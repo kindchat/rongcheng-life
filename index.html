@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fff4e2"><title>绒城人生 · 第一份工资</title><link rel="icon" href="data:,"><style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fff4e2"><title>绒城人生 · 漫步绒安里</title><link rel="icon" href="data:,"><style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 :root{--ink:#4a3028;--sub:#805f4e;--red:#b64037;--pine:#216258;--paper:#fffaee;--line:#ebd8bd;--pad:clamp(14px,4.6vw,22px);--bottom:max(env(safe-area-inset-bottom),12px);--top:max(10px,env(safe-area-inset-top));font:16px/1.54 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:#76513b}
 body{margin:0;display:grid;place-items:center;height:100vh;height:100dvh;overflow:hidden;user-select:none;-webkit-user-select:none}
 body:before{content:"";position:fixed;inset:-50px;background:linear-gradient(#412d3988,#49211fbf),var(--citybg) center/cover;filter:blur(23px);z-index:-1}
@@ -261,7 +261,138 @@ details article{padding:9px;margin:12px 0;box-shadow:none;background:#fff5e2;bor
 @media(max-width:510px){.opening{top:max(16%,calc(var(--top) + 53px))}}
 @media(max-height:645px){.mirror>.doll{bottom:16.5%}}
 
-</style></head><body><main id="game"><div id="temp" hidden>临时试玩 · 刷新会丢失进度，可在设定重试</div><div id="play"><div style="margin:30vh auto;text-align:center">绒安里正在开门…</div></div><div role="status" id="toast" hidden></div></main><script>(()=>{"use strict"; const C={"schemaVersion":1,"contentVersion":"1.0.0","chapterId":"rc.week01","title":"第一份工资","initial":{"wallet":60,"energy":3,"mood":3},"max":5,"rent":80,"wage":25,"perfectPay":15,"orderEnergy":{"move":1,"night":2},"look":{"fur":{"cream":"奶油白","mint":"薄荷绿"},"eye":{"round":"圆眼","almond":"杏眼"},"iris":{"amber":"琥珀","jade":"薄荷绿瞳"},"cheek":{"plain":"素颜","rose":"粉腮红"},"outfit":{"gingham":"草莓格纹裙","sailor":"海军蓝套装","redcoat":"草莓红外套"},"head":{"none":"不戴头饰","daisy":"雏菊发夹","ribbon":"补好的蝴蝶结"}},"locked":["redcoat","ribbon"],"trait":{"candid":"嘴硬","soft":"暖心"},"days":[{"day":1,"id":"wish","place":"home","title":"贴在冰箱上的愿望","text":"新房子的钥匙转了三圈才开。口袋里有 60 枚，周六交租要 80 枚。先在冰箱贴一张愿望，周日还可以改主意。","choices":[{"id":"coat","title":"想穿草莓红外套 · 45 枚","hint":"通勤路上，橱窗里那一件。","say":["我就看看。记尺码只是怕忘。","想穿着它去见第一个来做客的人。"]},{"id":"light","title":"想买小夜灯 · 30 枚","hint":"让桌子靠窗的那一角亮起来。","say":["我不怕黑。我怕钥匙孔怕黑。","以后回家，窗子里会有人等我。"]}]},{"day":2,"id":"move","place":"shop","title":"搬去两站以外","text":"第一位顾客把一把旧钥匙攥在手里。「她明天搬家。别送太大的。」店长半句竖起一只耳朵。只来得及再问一句。","ask":[["far","她搬去多远？","两站地。我们以前住对门，每周六拖着拖鞋就去敲门。"],["need","她还缺点什么？","纸箱已经堆到门口了。我想送个塞进兜里的。她还没说以后周六怎么过。"]],"goods":[["alpaca","奶油羊驼","很大一只，抱起来没声音"],["rabbit","薄荷兔","巴掌大，长耳朵能夹纸条"]],"cards":[["visit","周六照旧，记得多留一双拖鞋。"],["sleep","今晚好好睡，明天又是新生活。"]],"correct":["rabbit","visit"],"reply":["我想送个小小的，还能让她知道，以后我会常去。","卡片我收下了。它要能放进口袋就好了。","它刚好能窝在手心里。可我更想约好下次见面。","能再借支笔吗？我想把周六几点去也写上。"],"say":["两站地。瞧把你俩给远的。","你把两站路，折成了一张小卡。"],"receipt":["搬完家，她给我寄来一张新门牌的照片。","她在新家门口，真的摆了两双拖鞋。"]},{"day":3,"id":"fork","place":"shop","title":"还有最后一班车","text":"店里来了急单。同事栗子捧着一枚开线的蝴蝶结，双手腾不开。加班车和末班车停在同一站。","choices":[{"id":"extra","title":"留下赶急单","cash":20,"energy":-2,"mood":-1,"hint":"多挣 20 枚，精力 −2，心情 −1。","say":["今晚卷的是包装纸。顺带卷了一下我。","打烊的时候，橱窗里的红外套还在。"]},{"id":"help","title":"陪栗子把结缝好","energy":-1,"mood":1,"hint":"精力 −1，心情 +1。周六会有一份回礼。","say":["是线自己穿过针眼的。我路过。","针脚有点歪，栗子说这样她认得出来。"]}]},{"day":4,"id":"rain","place":"home","title":"雨把闹钟按掉了","text":"明天值班要用 2 格精力。半句在群里留言「两位客人都喜欢你包的礼物，周六就有回访单。记得留一格力气。」","choices":[{"id":"nap","title":"关窗，好好补觉","energy":3,"hint":"精力 +3，明晚能多留力气。","say":["今天唯一的会议，和枕头开。","先把电充给自己。"]},{"id":"walk","title":"听雨，出门拍张照","setEnergy":2,"mood":1,"hint":"精力恢复至 2，心情 +1。得雨滴贴纸，周六没力气加班。","say":["雨把刘海梳成了三根。拍了。","一只小水洼，装下了整座钟楼。"]}]},{"day":5,"id":"night","place":"shop","title":"夜班的第二把椅子","text":"第二位客人特地压低了声音。「今晚是她第一次自己值夜班，想给她留个伴。」","ask":[["dark","她怕黑吗？","胆子可大了。她值班时最怕吵醒隔壁休息室的人。"],["where","礼物要放在哪儿？","值班台的第二把椅子。上次会叫的鸭子，半夜就被没收了。"]],"goods":[["panda","柿子小熊猫","捏一下会咯咯响"],["alpaca","奶油羊驼","抱起来很安静，不会响"]],"cards":[["home","累了就早点回家。"],["moon","凌晨三点，也有人和你一起醒着。"]],"correct":["alpaca","moon"],"reply":["她得守到天亮，旁边还有人睡觉呢。","这句写得好。可这只会吵醒隔壁。","这么安静正好。今晚她可不能提前回家。","今晚，值班表上能多写一个名字了。"],"say":["第二把椅子不用打卡。待遇真好。","今晚那把椅子不会空着了。"],"receipt":["她给值班台的第二把椅子拍了张照。","凌晨三点收到照片，羊驼也戴上了工牌。"]},{"day":6,"id":"rent","place":"home","title":"第一张房租收据","text":"先付清本周房租，再决定傍晚做点什么。","choices":[{"id":"photo","title":"收工，和栗子合影","mood":1,"hint":"心情 +1，留下一张合影贴纸。","say":["拍了三张。最好看的是按错的那张。","栗子把好看的半边让给了我。"]},{"id":"return","title":"再接一份回访单","energy":-1,"mood":-1,"hint":"两单都贴心且精力至少 1。多挣 15 枚，精力 −1，心情 −1。","say":["我的手艺被点名了。手本人想下班。","她们都记得是我包的礼物。"]}]},{"day":7,"id":"keep","place":"home","title":"第一份工资，想换什么？","text":"房租已经交清。今天只能挑一件，也可以先攒着。","choices":[{"id":"redcoat","title":"穿上草莓红外套","cash":-45,"hint":"45 枚 · 自动穿上，原来的衣服还在。","say":["我对着橱窗练过好多次，说「就它吧」。","第一次，自己把喜欢的颜色穿回了家。"],"letter":"栗子发来一张街角的照片。满街都是伞，只有你像一颗会走路的草莓。"},{"id":"lamp","title":"点亮桌边小夜灯","cash":-30,"hint":"30 枚 · 出租屋的桌角从此亮着。","say":["房东没说，原来这里也可以这么像家。","我在窗边点了一颗只属于自己的星星。"],"letter":"夜班的客人说，今早交班时看见你的窗灯了。她隔着两条街跟你挥了挥手。"},{"id":"save","title":"存进下周的信封","hint":"保留全部余额，得到存钱信封图案。","say":["没花掉的钱也配拍毕业照。","明天的我，拆开信封会很开心。"],"letter":"信封里多了张小纸条。上面是昨晚的字迹「别忘了，你也可以给自己买礼物。」"}]}],"callbacks":{"extra":"收据背面是半句画的末班车，车窗里坐着一只打瞌睡的兔子。","help":"栗子把修好的蝴蝶结别在你耳边。「针脚歪的那一面，朝里。」"},"next":{"extra":"半句给你留了靠窗的早班。","help":"栗子把剩下的半卷丝带也带来了。"},"ending":{"extra":{"redcoat":"末班车上的小草莓","lamp":"加班后的一盏灯","save":"明天的底气"},"help":{"redcoat":"针脚歪歪的红外套","lamp":"窗边有两颗星","save":"蝴蝶结系住的明天"}}},manifest={"shadow":{"id":"shadow","revision":1,"file":"assets/shadow.webp","origin":"矢量足底影","canvas":[1080,1080],"crop":[226,970,628,108],"eyes":[540,351],"foot":[540,1038],"z":0,"bytes":13418,"fallback":"显示名称，暂停导出并重试"},"feet":{"id":"feet","revision":1,"file":"assets/feet.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[374,802,332,243],"eyes":[540,351],"foot":[540,1038],"z":1,"bytes":16034,"fallback":"显示名称，暂停导出并重试"},"gingham":{"id":"gingham","revision":1,"file":"assets/gingham.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[277,572,519,347],"eyes":[540,351],"foot":[540,1038],"z":2,"bytes":36682,"fallback":"显示名称，暂停导出并重试"},"sailor":{"id":"sailor","revision":1,"file":"assets/sailor.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[277,572,519,347],"eyes":[540,351],"foot":[540,1038],"z":3,"bytes":40934,"fallback":"显示名称，暂停导出并重试"},"redcoat":{"id":"redcoat","revision":1,"file":"assets/redcoat.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[286,578,508,351],"eyes":[540,351],"foot":[540,1038],"z":4,"bytes":40534,"fallback":"显示名称，暂停导出并重试"},"paws-cream":{"id":"paws-cream","revision":1,"file":"assets/paws-cream.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[283,665,512,186],"eyes":[540,351],"foot":[540,1038],"z":5,"bytes":21988,"fallback":"显示名称，暂停导出并重试"},"paws-mint":{"id":"paws-mint","revision":1,"file":"assets/paws-mint.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[282,665,513,186],"eyes":[540,351],"foot":[540,1038],"z":6,"bytes":24728,"fallback":"显示名称，暂停导出并重试"},"head-cream":{"id":"head-cream","revision":1,"file":"assets/head-cream.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[63,86,966,602],"eyes":[540,351],"foot":[540,1038],"z":7,"bytes":202150,"fallback":"显示名称，暂停导出并重试"},"head-mint":{"id":"head-mint","revision":1,"file":"assets/head-mint.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[63,86,966,601],"eyes":[540,351],"foot":[540,1038],"z":8,"bytes":223268,"fallback":"显示名称，暂停导出并重试"},"rose":{"id":"rose","revision":1,"file":"assets/rose.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[296,395,496,108],"eyes":[540,351],"foot":[540,1038],"z":9,"bytes":11420,"fallback":"显示名称，暂停导出并重试"},"round-amber":{"id":"round-amber","revision":1,"file":"assets/round-amber.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[351,297,375,164],"eyes":[540,351],"foot":[540,1038],"z":10,"bytes":8506,"fallback":"显示名称，暂停导出并重试"},"round-jade":{"id":"round-jade","revision":1,"file":"assets/round-jade.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[351,297,375,164],"eyes":[540,351],"foot":[540,1038],"z":11,"bytes":8820,"fallback":"显示名称，暂停导出并重试"},"almond-amber":{"id":"almond-amber","revision":1,"file":"assets/almond-amber.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[357,313,385,138],"eyes":[540,351],"foot":[540,1038],"z":12,"bytes":8322,"fallback":"显示名称，暂停导出并重试"},"almond-jade":{"id":"almond-jade","revision":1,"file":"assets/almond-jade.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[357,313,385,138],"eyes":[540,351],"foot":[540,1038],"z":13,"bytes":8482,"fallback":"显示名称，暂停导出并重试"},"daisy":{"id":"daisy","revision":1,"file":"assets/daisy.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[238,232,126,106],"eyes":[540,351],"foot":[540,1038],"z":14,"bytes":4156,"fallback":"显示名称，暂停导出并重试"},"ribbon":{"id":"ribbon","revision":1,"file":"assets/ribbon.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[628,80,264,204],"eyes":[540,351],"foot":[540,1038],"z":15,"bytes":11142,"fallback":"显示名称，暂停导出并重试"},"room":{"id":"room","revision":1,"file":"assets/room.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1152,969],"crop":[0,0,1152,969],"eyes":null,"foot":null,"z":0,"bytes":92224,"fallback":"保留文字，允许重试"},"lit":{"id":"lit","revision":1,"file":"assets/lit.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1152,969],"crop":[0,0,1152,969],"eyes":null,"foot":null,"z":0,"bytes":92010,"fallback":"保留文字，允许重试"},"counter":{"id":"counter","revision":1,"file":"assets/counter.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1152,959],"crop":[0,0,1152,959],"eyes":null,"foot":null,"z":0,"bytes":47322,"fallback":"保留文字，允许重试"},"shop":{"id":"shop","revision":1,"file":"assets/shop.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1152,959],"crop":[0,0,1152,959],"eyes":null,"foot":null,"z":0,"bytes":64246,"fallback":"保留文字，允许重试"},"fitting":{"id":"fitting","revision":1,"file":"assets/fitting.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1040,1231],"crop":[0,0,1040,1231],"eyes":null,"foot":null,"z":0,"bytes":75354,"fallback":"保留文字，允许重试"},"rabbit":{"id":"rabbit","revision":1,"file":"assets/rabbit.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[720,720],"crop":[44,78,645,610],"eyes":null,"foot":null,"z":0,"bytes":93502,"fallback":"保留文字，允许重试"},"panda":{"id":"panda","revision":1,"file":"assets/panda.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[720,720],"crop":[16,68,586,615],"eyes":null,"foot":null,"z":0,"bytes":97452,"fallback":"保留文字，允许重试"},"alpaca":{"id":"alpaca","revision":1,"file":"assets/alpaca.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[720,720],"crop":[130,14,426,669],"eyes":null,"foot":null,"z":0,"bytes":71402,"fallback":"保留文字，允许重试"},"boss":{"id":"boss","revision":1,"file":"assets/boss.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[720,720],"crop":[9,0,619,648],"eyes":null,"foot":null,"z":0,"bytes":76582,"fallback":"保留文字，允许重试"},"visitor":{"id":"visitor","revision":1,"file":"assets/visitor.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[540,540],"crop":[62,62,419,473],"eyes":null,"foot":null,"z":0,"bytes":55566,"fallback":"保留文字，允许重试"},"friend":{"id":"friend","revision":1,"file":"assets/friend.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[540,540],"crop":[60,36,418,499],"eyes":null,"foot":null,"z":0,"bytes":55248,"fallback":"保留文字，允许重试"},"torn":{"id":"torn","revision":1,"file":"assets/torn.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[540,540],"crop":[60,56,422,422],"eyes":null,"foot":null,"z":0,"bytes":19290,"fallback":"保留文字，允许重试"},"city":{"id":"city","revision":1,"file":"assets/city.webp","origin":"绒城人生/全城地图/绒城六区全景-无标牌.png","canvas":[4740,3000],"crop":[0,0,4740,3000],"eyes":null,"foot":null,"z":0,"bytes":438108,"fallback":"保留文字，允许重试"},"lake":{"id":"lake","revision":1,"file":"assets/lake.webp","origin":"绒城人生/绒安里/高清原图/03_街区和湖畔.png","canvas":[3072,1973],"crop":[0,0,3072,1973],"eyes":null,"foot":null,"z":0,"bytes":268220,"fallback":"保留文字，允许重试"},"lane":{"id":"lane","revision":1,"file":"assets/lane.webp","origin":"Blender • 第一份工资/art/lane.py","canvas":[1848,1158],"crop":[0,0,1848,1158],"eyes":null,"foot":null,"z":0,"bytes":195842,"fallback":"保留文字，允许重试"},"dusk":{"id":"dusk","revision":1,"file":"assets/dusk.webp","origin":"Blender • 第一份工资/art/lane.py","canvas":[1848,1158],"crop":[0,0,1848,1158],"eyes":null,"foot":null,"z":0,"bytes":180968,"fallback":"保留文字，允许重试"}},assets={"shadow":"assets/shadow.webp","feet":"assets/feet.webp","gingham":"assets/gingham.webp","sailor":"assets/sailor.webp","redcoat":"assets/redcoat.webp","paws-cream":"assets/paws-cream.webp","paws-mint":"assets/paws-mint.webp","head-cream":"assets/head-cream.webp","head-mint":"assets/head-mint.webp","rose":"assets/rose.webp","round-amber":"assets/round-amber.webp","round-jade":"assets/round-jade.webp","almond-amber":"assets/almond-amber.webp","almond-jade":"assets/almond-jade.webp","daisy":"assets/daisy.webp","ribbon":"assets/ribbon.webp","room":"assets/room.webp","lit":"assets/lit.webp","counter":"assets/counter.webp","shop":"assets/shop.webp","fitting":"assets/fitting.webp","rabbit":"assets/rabbit.webp","panda":"assets/panda.webp","alpaca":"assets/alpaca.webp","boss":"assets/boss.webp","visitor":"assets/visitor.webp","friend":"assets/friend.webp","torn":"assets/torn.webp","city":"assets/city.webp","lake":"assets/lake.webp","lane":"assets/lane.webp","dusk":"assets/dusk.webp"};
+
+.mirror canvas,.tenant canvas,.behind canvas,.portrait canvas,.mannequin canvas,.walking canvas{cursor:pointer;touch-action:manipulation}
+.options:has([data-act$="sky"]){overflow-x:auto;justify-content:flex-start;padding:12px 4px;scrollbar-width:thin}
+.options:has([data-act$="sky"]) .tile{flex:0 0 30%;font-size:13px}
+@media(max-width:361px){.options:has([data-act$="sky"]) .tile{flex-basis:35%}}
+.directWalk{color:var(--pine);width:100%;margin:4px 0 0}
+.welcome .directWalk+.dock{margin-top:8px}
+.welcome .portrait{width:min(60%,28dvh)}
+@media(max-height:640px){.welcome .portrait{width:24dvh}.door .brand{top:3%}.door .brand h1{font-size:34px}.welcome{padding:12px 12px 5px}.welcome p{margin:0}.welcome .main{margin:5px 0}}
+.explore{background:#fce7cb}
+.promenade{position:relative;flex:1;min-height:0;overflow:hidden;isolation:isolate;touch-action:none;cursor:crosshair;background:#deb497}
+.ribbonWorld{position:absolute;top:0;left:0;will-change:transform}
+.backdrop,.rail{position:absolute;width:100%;height:100%;inset:0;pointer-events:none}
+.backdrop{z-index:-1}.rail{z-index:3}
+.promenade:before{content:"";position:absolute;top:0;width:100%;height:36%;background:linear-gradient(#3a182800,#3a18284a,transparent);z-index:1;pointer-events:none}
+.walking{position:absolute;left:0;top:0;z-index:2;will-change:transform}
+.walking canvas{filter:drop-shadow(0 4px 3px #5c3c303b)}
+.waypoint{display:none;position:absolute;pointer-events:none;border:3px solid #fffbe4;border-radius:50%;width:33px;height:14px;translate:-50% -50%;box-shadow:0 0 8px 3px #ffba53;opacity:.85}
+.waypoint.show{display:block}
+.streetNav,.walkBar{position:absolute;left:12px;right:12px;display:flex;align-items:center;gap:8px;z-index:4;pointer-events:none}
+.streetNav>*:not(i),.walkBar>*{pointer-events:auto}
+.streetNav{top:calc(var(--top) + 56px)}
+.streetNav>.tool{margin-left:auto}
+.streetTool,.enterNear{background:#fff8e9f7;color:#633d31;box-shadow:0 2px 8px #3918113d;border-radius:24px;padding:0 13px;font-size:14px}
+.streetTool.errands{background:#1b6057;color:white;box-shadow:0 0 0 1px #fbf0d7aa,0 2px 8px #2819186b}
+.walkBar{bottom:20px;justify-content:space-between;gap:10px}
+.walkBar .tool{width:54px;height:54px;touch-action:none;background:#fff6e9f5;border:2px solid #fff6e7;box-shadow:inset 0 -3px #f2c49377,0 3px 5px #31100f38}
+.walkBar .tool svg{width:25px;height:25px}
+.enterNear{font-size:16px;background:#fdf6e5;border:1px solid #fff;padding:0 20px;color:var(--pine);box-shadow:0 3px 0 #ac704caa,0 5px 9px #29101136}
+.signpost{position:absolute;top:32%;translate:-50% -50%;background:#fff8eaf7;color:#624335;border:2px solid #fff;font-size:14px;gap:4px;white-space:nowrap;border-radius:24px;padding:0 10px;z-index:2;box-shadow:0 4px 10px #53261755;max-height:44px}
+.signpost:after{content:"";position:absolute;top:100%;left:calc(50% - 7px);border:8px solid transparent;border-top-color:white}
+.signpost.featured{background:#c44134;color:white;outline:3px solid #ffce7caa}
+.signpost em{font-size:11px;color:#ad4030;font-style:normal;line-height:1.9;background:#fff1c3;padding:0 4px;border-radius:6px}
+.tips{position:absolute;bottom:46%;z-index:3;pointer-events:none;left:50%;translate:-50%;padding:6px 13px;background:#4b2521db;color:white;white-space:nowrap;border-radius:16px;font-size:13px;transition:opacity .25s}
+.quiet{opacity:0}
+.todayPanel{padding-top:15px;margin-top:-10px;padding-bottom:max(6px,env(safe-area-inset-bottom))}
+.todayPanel .dock{margin-top:10px}
+.todayLine,.freeHeading{display:flex;justify-content:space-between;gap:9px;align-items:center}
+.todayLine h2{font-size:clamp(17px,4.42vw,21px)}
+.todayLine>.main,.todayLine>.pill{width:auto;flex:none;font-size:15px;padding:0 16px;gap:4px;min-height:46px}
+.todayLine>.pill{padding:0 11px;font-size:14px}
+.weekTicks{display:flex;gap:5px;margin-top:7px}
+.weekTicks i,.passport i{display:grid;place-items:center;border-radius:50%;background:#f2e2ce;font:600 12px/1 sans-serif;color:#845743;width:22px;height:22px}
+.weekTicks .current,.passport .hot{background:var(--red);color:white}
+.weekTicks .past,.passport .done{background:#c7e5d7;color:var(--pine)}
+.freeHeading{margin-bottom:10px}
+.tokens{background:#fbdf9e;padding:5px 10px;color:#653720;border:1px solid #e9b26a;display:inline-flex;gap:5px;align-items:center;border-radius:20px;font-size:14px;box-shadow:0 2px 0 #92512822}
+.tokens b{font-size:16px}.tokens svg{color:#b75e26;fill:#ffebb9}
+.guide .storyTop,.barista .storyTop{margin-bottom:10px}
+.brief,.supply button,.destinations button,.brewAd,.barista .asker,.shopfront>.scroll>.asker,.choices3 button{background:var(--paper);border:1px solid #e7c5a2;box-shadow:0 2px 5px #8057370e;border-radius:19px;padding:14px}
+.asker{display:flex;align-items:center;gap:12px}
+.asker>img,.asker>.doll{width:22%;flex:none;max-height:95px;object-fit:contain}
+.asker p{font-size:16px;line-height:1.56;margin-top:4px}.asker b{color:var(--pine);font-size:15px}
+.smallhint{font-size:14px;color:#815944;line-height:1.6}
+.passport{display:flex;justify-content:space-between;border-top:1px dashed #d2a978;border-bottom:1px dashed #d2a978;margin:16px 0;padding:11px 2px}
+.passport i{width:34px;height:34px;background:#fffbf0;border:1px dashed #d9b796;font-size:15px}
+.parcel{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:12px 0 7px}
+.parcel>div,.parcelItem{display:flex;align-items:center;justify-content:center;gap:5px;border-radius:12px;min-height:45px;background:#f9ead7;color:#835444;border:1px dashed #ceac87;font-size:14px}
+.parcelItem{color:#634539;border:1px solid #e6b895;background:#fff2de;gap:3px;font-size:13px}
+.parcelItem .merch{height:auto;width:auto;border:0;background:none}.parcelItem .merch svg{width:21px}
+.destinations{display:grid;gap:8px;margin:11px 0}
+.destinations button{display:flex;justify-content:flex-start;text-align:left;gap:11px;padding:13px;color:var(--pine)}
+.destinations span{flex:1}.destinations small{display:block;margin-top:3px;color:var(--sub);font-size:14px}
+.destinations .deliverHere{border:1px solid #cf5944;background:#fff2da;color:var(--red)}
+.venue{height:clamp(100px,19dvh,165px);border-radius:19px;overflow:hidden;position:relative;margin:0 0 14px;box-shadow:0 4px 14px #5928231a}
+.venue>div{height:100%;background-size:600% auto}
+.venue .tokens{position:absolute;top:9px;right:9px}
+.shopNote{border:1px dashed #569877;color:var(--pine);padding:13px;background:#ecf4da;font-size:16px;line-height:1.55;border-radius:18px;margin:10px 0 14px}
+.supply,.choices3{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.supply button{display:flex;flex-direction:column;padding:11px 4px;justify-content:flex-start}
+.supply button b{margin-top:auto;border-top:1px dashed #dbb991;padding-top:6px;color:var(--pine);font-size:14px}
+.supply small{font-size:13px;margin:0 3px 5px}
+.supply button.on,.choices3 .on,.suits .on{border-color:#d57450;background:#ffeace}
+.merch{width:52px;height:52px;border-radius:50%;background:#faddbb;color:#a8492b;display:grid;place-items:center;border:3px solid white}
+.merch svg{width:30px;height:30px;fill:#ffc974}
+.merch.rose,.merch.donut{background:#ffd7d4;color:#a82842}.merch.rose svg,.merch.donut svg{fill:#fa8992}
+.merch.jasmine,.merch.daisy{background:#d5ecd5;color:var(--pine)}.merch.daisy svg,.merch.jasmine svg{fill:white}
+.merch.sun,.merch.lemon{background:#ffed96}
+.dispatch{margin:19px 0 4px}.dispatch .brief{margin:9px 0 13px}
+.shopfront .foot{margin:0;gap:10px}
+.shopfront .foot .pill{width:43%;font-size:15px}
+.tryRoom{position:relative;overflow:hidden;height:clamp(187px,32dvh,295px);border-radius:18px;container-type:size}
+.tryRoom .cover{object-position:center 65%}
+.mannequin{height:80%;top:10%;margin:auto;width:auto}
+.suits{gap:8px;margin-bottom:13px}
+.suits button{font-size:14px;background:var(--paper);padding:6px;min-height:64px}
+.suits img{width:30%;object-fit:contain}.suits small{display:block;margin-top:5px}
+.brewAd{display:flex;gap:10px;margin-bottom:14px}
+.brewAd p{margin-top:6px}
+.barista .scroll{padding-top:8px}
+.cupScene{background:radial-gradient(circle at 50% 22%,#ffecd3,transparent 70%),linear-gradient(#e9c8a7 78%,#c98d65 78%);position:relative;height:clamp(142px,25dvh,210px);margin:12px 0;border-radius:20px;overflow:hidden}
+.cupScene p{position:absolute;inset:auto 0 0;color:#fffaf1;font-size:14px;text-align:center;font-weight:bold;text-shadow:0 1px 3px #502619;line-height:1.4;padding:5px}
+.cupDecor{position:absolute;left:50%;bottom:24%;translate:-50%;height:54%;aspect-ratio:1.25}
+.mug{position:absolute;inset:0;border:7px solid #fff7e9;border-radius:7px 7px 32% 32%;background:#e9d1ac;box-shadow:0 8px 13px #73352166;overflow:hidden}
+.cupDecor:before{position:absolute;content:"";left:76%;width:46%;height:48%;top:9%;border-radius:50%;border:9px solid #fff6e8;box-shadow:1px 5px 7px #71302055}
+.pourSpout{position:absolute;top:-50%;bottom:1%;left:45%;width:10%;background:#985033;opacity:0}
+.pouring .pourSpout{opacity:1}
+.milkFill{position:absolute;bottom:0;left:0;right:0;border-top:10px solid #ffedc6;background:linear-gradient(#cd9561,#6d3724);height:6%}
+.mug i{position:absolute;inset:0;display:grid;place-items:center;font-size:34px;color:white;font-style:normal}
+.meter{border-radius:24px;background:#ac7552;border:3px solid white;box-shadow:0 1px 4px #64412866;height:30px;position:relative;margin-bottom:16px}
+.ideal,.meter i{position:absolute;inset:0 auto;background:repeating-linear-gradient(115deg,#ffd168 0 6px,#ffdd89 6px 12px)}
+.meter i{width:9px;top:-8px;bottom:-8px;border-radius:6px;background:#156155;border:2px solid #f5fff0;left:0;translate:-50%;box-shadow:0 1px 5px #4d221956}
+.choices3{margin:7px 0 12px}
+.choices3 button{padding:9px 3px}
+.barista h3{color:var(--pine);font-size:16px}
+.thanks{text-align:center}.thanks img{width:42%;margin:7px auto 16px}.thanks>b{font-size:22px;color:var(--red)}
+@media(max-width:359px){
+ .todayLine>.main{padding:0 10px}.weekTicks{gap:4px}.weekTicks i{width:20px;height:20px}
+ .signpost{font-size:12px;padding:0 7px;gap:3px}.signpost em{font-size:10px}
+ .walkBar .tool{width:46px;height:46px}.parcelItem{font-size:12px}
+ .parcelItem .merch svg{width:16px}.brief{padding:11px}.suits button{font-size:13px}
+}
+@media(max-height:720px){
+ .todayPanel{padding-top:10px}.todayPanel .dock{margin-top:5px}.todayLine h2{font-size:16px}.weekTicks{margin-top:3px}
+ .signpost{top:34%;padding:0 7px;font-size:13px}
+ .streetNav{top:calc(var(--top) + 49px)}.walkBar{bottom:13px}.tips{bottom:46%}
+ .streetTool{font-size:13px}.walkBar .tool{height:47px;width:47px}.todayPanel .dock button{min-height:44px}
+ .cupScene{height:118px}.barista .storyTop{min-height:33px}.choices3{margin:5px 0}
+}
+@media(max-height:610px){.signpost{top:35%;font-size:12px;gap:2px}.signpost>svg{display:none}.tips{bottom:47%;font-size:12px}.streetNav{top:52px}.todayPanel .dock{padding-top:0}.walkBar .tool{width:44px;height:44px}}
+
+
+.ribbonWorld .signpost{top:var(--label-y);font-size:13px;gap:3px;padding:0 8px;min-height:37px;max-height:38px}
+.explore .tips{bottom:auto;top:calc(var(--top) + 112px);line-height:1.2}
+@media(max-height:740px){.explore .tips{top:45%;font-size:12px}.ribbonWorld .signpost{padding:0 6px;font-size:12px}.signpost>svg{display:none}}
+
+
+.promenade{overflow:clip}
+.chatter{position:absolute;z-index:3;transform:translateX(-50%);font-weight:600;font-size:13px;line-height:1.5;color:#54382e;background:#fffaf0fa;border:1px solid #f4d7ae;padding:7px 13px;border-radius:18px;text-align:center;box-shadow:0 3px 10px #461f282e;pointer-events:none;max-width:85%;width:max-content}
+.chatter:after{content:"";position:absolute;top:100%;left:calc(50% - 6px);border:7px solid transparent;border-top-color:#fffaf0}
+@media(max-height:630px){.chatter{font-size:12px;padding:5px 10px}}
+</style></head><body><main id="game"><div id="temp" hidden>临时试玩 · 刷新会丢失进度，可在设定重试</div><div id="play"><div style="margin:30vh auto;text-align:center">绒安里正在开门…</div></div><div role="status" id="toast" hidden></div></main><script>(()=>{"use strict"; const C={"schemaVersion":1,"contentVersion":"1.0.0","chapterId":"rc.week01","title":"第一份工资","initial":{"wallet":60,"energy":3,"mood":3},"max":5,"rent":80,"wage":25,"perfectPay":15,"orderEnergy":{"move":1,"night":2},"look":{"fur":{"cream":"奶油白","mint":"薄荷绿"},"eye":{"round":"圆眼","almond":"杏眼"},"iris":{"amber":"琥珀","jade":"薄荷绿瞳"},"cheek":{"plain":"素颜","rose":"粉腮红"},"outfit":{"gingham":"草莓格纹裙","sailor":"海军蓝套装","redcoat":"草莓红外套"},"head":{"none":"不戴头饰","daisy":"雏菊发夹","ribbon":"补好的蝴蝶结"}},"locked":["redcoat","ribbon"],"trait":{"candid":"嘴硬","soft":"暖心"},"days":[{"day":1,"id":"wish","place":"home","title":"贴在冰箱上的愿望","text":"新房子的钥匙转了三圈才开。口袋里有 60 枚，周六交租要 80 枚。先在冰箱贴一张愿望，周日还可以改主意。","choices":[{"id":"coat","title":"想穿草莓红外套 · 45 枚","hint":"通勤路上，橱窗里那一件。","say":["我就看看。记尺码只是怕忘。","想穿着它去见第一个来做客的人。"]},{"id":"light","title":"想买小夜灯 · 30 枚","hint":"让桌子靠窗的那一角亮起来。","say":["我不怕黑。我怕钥匙孔怕黑。","以后回家，窗子里会有人等我。"]}]},{"day":2,"id":"move","place":"shop","title":"搬去两站以外","text":"第一位顾客把一把旧钥匙攥在手里。「她明天搬家。别送太大的。」店长半句竖起一只耳朵。只来得及再问一句。","ask":[["far","她搬去多远？","两站地。我们以前住对门，每周六拖着拖鞋就去敲门。"],["need","她还缺点什么？","纸箱已经堆到门口了。我想送个塞进兜里的。她还没说以后周六怎么过。"]],"goods":[["alpaca","奶油羊驼","很大一只，抱起来没声音"],["rabbit","薄荷兔","巴掌大，长耳朵能夹纸条"]],"cards":[["visit","周六照旧，记得多留一双拖鞋。"],["sleep","今晚好好睡，明天又是新生活。"]],"correct":["rabbit","visit"],"reply":["我想送个小小的，还能让她知道，以后我会常去。","卡片我收下了。它要能放进口袋就好了。","它刚好能窝在手心里。可我更想约好下次见面。","能再借支笔吗？我想把周六几点去也写上。"],"say":["两站地。瞧把你俩给远的。","你把两站路，折成了一张小卡。"],"receipt":["搬完家，她给我寄来一张新门牌的照片。","她在新家门口，真的摆了两双拖鞋。"]},{"day":3,"id":"fork","place":"shop","title":"还有最后一班车","text":"店里来了急单。同事栗子捧着一枚开线的蝴蝶结，双手腾不开。加班车和末班车停在同一站。","choices":[{"id":"extra","title":"留下赶急单","cash":20,"energy":-2,"mood":-1,"hint":"多挣 20 枚，精力 −2，心情 −1。","say":["今晚卷的是包装纸。顺带卷了一下我。","打烊的时候，橱窗里的红外套还在。"]},{"id":"help","title":"陪栗子把结缝好","energy":-1,"mood":1,"hint":"精力 −1，心情 +1。周六会有一份回礼。","say":["是线自己穿过针眼的。我路过。","针脚有点歪，栗子说这样她认得出来。"]}]},{"day":4,"id":"rain","place":"home","title":"雨把闹钟按掉了","text":"明天值班要用 2 格精力。半句在群里留言「两位客人都喜欢你包的礼物，周六就有回访单。记得留一格力气。」","choices":[{"id":"nap","title":"关窗，好好补觉","energy":3,"hint":"精力 +3，明晚能多留力气。","say":["今天唯一的会议，和枕头开。","先把电充给自己。"]},{"id":"walk","title":"听雨，出门拍张照","setEnergy":2,"mood":1,"hint":"精力恢复至 2，心情 +1。得雨滴贴纸，周六没力气加班。","say":["雨把刘海梳成了三根。拍了。","一只小水洼，装下了整座钟楼。"]}]},{"day":5,"id":"night","place":"shop","title":"夜班的第二把椅子","text":"第二位客人特地压低了声音。「今晚是她第一次自己值夜班，想给她留个伴。」","ask":[["dark","她怕黑吗？","胆子可大了。她值班时最怕吵醒隔壁休息室的人。"],["where","礼物要放在哪儿？","值班台的第二把椅子。上次会叫的鸭子，半夜就被没收了。"]],"goods":[["panda","柿子小熊猫","捏一下会咯咯响"],["alpaca","奶油羊驼","抱起来很安静，不会响"]],"cards":[["home","累了就早点回家。"],["moon","凌晨三点，也有人和你一起醒着。"]],"correct":["alpaca","moon"],"reply":["她得守到天亮，旁边还有人睡觉呢。","这句写得好。可这只会吵醒隔壁。","这么安静正好。今晚她可不能提前回家。","今晚，值班表上能多写一个名字了。"],"say":["第二把椅子不用打卡。待遇真好。","今晚那把椅子不会空着了。"],"receipt":["她给值班台的第二把椅子拍了张照。","凌晨三点收到照片，羊驼也戴上了工牌。"]},{"day":6,"id":"rent","place":"home","title":"第一张房租收据","text":"先付清本周房租，再决定傍晚做点什么。","choices":[{"id":"photo","title":"收工，和栗子合影","mood":1,"hint":"心情 +1，留下一张合影贴纸。","say":["拍了三张。最好看的是按错的那张。","栗子把好看的半边让给了我。"]},{"id":"return","title":"再接一份回访单","energy":-1,"mood":-1,"hint":"两单都贴心且精力至少 1。多挣 15 枚，精力 −1，心情 −1。","say":["我的手艺被点名了。手本人想下班。","她们都记得是我包的礼物。"]}]},{"day":7,"id":"keep","place":"home","title":"第一份工资，想换什么？","text":"房租已经交清。今天只能挑一件，也可以先攒着。","choices":[{"id":"redcoat","title":"穿上草莓红外套","cash":-45,"hint":"45 枚 · 自动穿上，原来的衣服还在。","say":["我对着橱窗练过好多次，说「就它吧」。","第一次，自己把喜欢的颜色穿回了家。"],"letter":"栗子发来一张街角的照片。满街都是伞，只有你像一颗会走路的草莓。"},{"id":"lamp","title":"点亮桌边小夜灯","cash":-30,"hint":"30 枚 · 出租屋的桌角从此亮着。","say":["房东没说，原来这里也可以这么像家。","我在窗边点了一颗只属于自己的星星。"],"letter":"夜班的客人说，今早交班时看见你的窗灯了。她隔着两条街跟你挥了挥手。"},{"id":"save","title":"存进下周的信封","hint":"保留全部余额，得到存钱信封图案。","say":["没花掉的钱也配拍毕业照。","明天的我，拆开信封会很开心。"],"letter":"信封里多了张小纸条。上面是昨晚的字迹「别忘了，你也可以给自己买礼物。」"}]}],"callbacks":{"extra":"收据背面是半句画的末班车，车窗里坐着一只打瞌睡的兔子。","help":"栗子把修好的蝴蝶结别在你耳边。「针脚歪的那一面，朝里。」"},"next":{"extra":"半句给你留了靠窗的早班。","help":"栗子把剩下的半卷丝带也带来了。"},"ending":{"extra":{"redcoat":"末班车上的小草莓","lamp":"加班后的一盏灯","save":"明天的底气"},"help":{"redcoat":"针脚歪歪的红外套","lamp":"窗边有两颗星","save":"蝴蝶结系住的明天"}}},poses={"face":{"frames":[{"root":[1,0,0,1,0,-0.001],"hips":[0.99865,0.0517,-0.0517,0.99866,32.51,-26.769],"chest":[0.99999,-0.00384,0.00382,0.99898,-10.502,1.955],"head":[0.99933,0.03656,-0.0364,0.99791,14.781,-19.143],"armL":[0.99001,0.12172,-0.14008,0.90676,90.802,8.376],"footL":[1,0,0,1,-3.405,16.741],"earL":[0.99758,0.06948,-0.06928,0.99681,22.091,-30.392],"armR":[0.98912,-0.11137,0.14597,0.66317,-99.21,316.746],"footR":[1,0,0,1,3.405,-16.742],"earR":[0.99999,0.0036,-0.00358,0.99922,7.609,4.701]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99874,0.04994,-0.04994,0.99875,31.38,-29.168],"chest":[0.99998,-0.00663,0.00659,0.99897,-12.346,0.188],"head":[0.99938,0.03529,-0.03519,0.99858,13.874,-22.241],"armL":[0.99036,0.11789,-0.13747,0.90114,88.9,10.59],"footL":[1,0,0,1,-3.405,13.951],"earL":[0.99434,0.10605,-0.10613,0.99425,30.192,-46.861],"armR":[0.98885,-0.11268,0.14753,0.65177,-100.016,321.854],"footR":[1,0,0,0.98754,3.405,-13.729],"earR":[0.99936,-0.03564,0.03568,0.99925,-0.605,28.66]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99899,0.04478,-0.04478,0.999,28.074,-35.081],"chest":[0.99996,-0.00896,0.00891,0.99895,-13.346,-7.053],"head":[0.9995,0.03162,-0.03157,0.99911,11.991,-29.177],"armL":[0.99066,0.11764,-0.13519,0.91289,87.787,-4.988],"footL":[1,0,0,1,-3.405,11.16],"earL":[0.9887,0.14952,-0.14988,0.98591,40.204,-69.346],"armR":[0.98858,-0.11776,0.14908,0.67251,-100.292,302.086],"footR":[1,0,0,0.96279,3.405,-3.149],"earR":[0.9962,-0.08672,0.08704,0.99341,-9.998,56.764]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99932,0.03656,-0.03656,0.99933,22.844,-42.366],"chest":[0.99994,-0.01068,0.01062,0.99893,-13.436,-17.575],"head":[0.99967,0.0258,-0.02577,0.99946,9.27,-37.757],"armL":[0.99092,0.12052,-0.13335,0.93792,87.511,-33.166],"footL":[1,0,0,1,-3.405,8.37],"earL":[0.98217,0.18745,-0.1878,0.97442,49.03,-91.514],"armR":[0.98831,-0.12586,0.15068,0.72151,-100.128,261.836],"footR":[1,0,0,0.95049,3.405,-5.197],"earR":[0.99055,-0.13655,0.13704,0.9828,-17.752,81.84]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99966,0.02586,-0.02586,0.99967,16.08,-48.182],"chest":[0.99993,-0.01168,0.01161,0.99892,-12.611,-28.373],"head":[0.99983,0.01821,-0.0182,0.99965,5.917,-45.124],"armL":[0.99109,0.12528,-0.13217,0.96691,88.149,-64.097],"footL":[1,0,0,1,-3.405,5.58],"earL":[0.97782,0.20876,-0.20888,0.96649,53.303,-107.691],"armR":[0.98808,-0.1355,0.15223,0.78947,-99.53,209.443],"footR":[1,0,0,0.96279,3.405,-29.386],"earR":[0.9848,-0.17301,0.17338,0.97345,-22.874,97.15]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99991,0.01339,-0.01339,0.99991,8.279,-49.816],"chest":[0.99993,-0.01187,0.01181,0.99892,-10.93,-36.447],"head":[0.99996,0.00939,-0.00938,0.99963,2.189,-48.495],"armL":[0.99115,0.13013,-0.1319,0.98764,89.778,-85.864],"footL":[1,0,0,1,-3.405,2.79],"earL":[0.97832,0.20652,-0.20655,0.96761,50.769,-113.554],"armR":[0.98793,-0.14466,0.15338,0.86305,-98.417,155.622],"footR":[1,0,0,0.98754,3.405,-61.784],"earR":[0.98202,-0.18812,0.18835,0.97132,-25.795,98.853]},{"root":[1,0,0,1,0,-0.001],"hips":[1,0,0,1,0,-45.486],"chest":[0.99994,-0.01126,0.0112,0.99892,-8.506,-39.611],"head":[1,-0.00008,0.00006,0.99933,-1.638,-45.956],"armL":[0.99107,0.13326,-0.13267,0.98865,92.383,-87.966],"footL":[1,0,0,1,-3.405,-0.001],"earL":[0.98369,0.17952,-0.17967,0.97731,41.316,-106.487],"armR":[0.98791,-0.15127,0.15378,0.92769,-96.685,111.107],"footR":[1,0,0,1,3.405,-76.454],"earR":[0.98364,-0.17968,0.17995,0.97728,-26.974,87.488]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99991,-0.01339,0.01339,0.99991,-8.181,-34.907],"chest":[0.99995,-0.00989,0.00983,0.99894,-5.504,-37.085],"head":[0.99995,-0.00954,0.00948,0.99871,-5.289,-37.094],"armL":[0.99085,0.13342,-0.13444,0.96314,95.774,-64.785],"footL":[1,0,0,1,-3.405,-2.791],"earL":[0.99112,0.13277,-0.13293,0.98939,27.14,-86.428],"armR":[0.98805,-0.15381,0.15314,0.97138,-94.302,83.902],"footR":[1,0,0,0.98754,3.405,-59.901],"earR":[0.9884,-0.15165,0.1519,0.98667,-26.221,67.683]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99966,-0.02586,0.02586,0.99967,-15.715,-19.472],"chest":[0.99997,-0.00783,0.00779,0.99896,-2.128,-29.693],"head":[0.99983,-0.01835,0.01823,0.99791,-8.52,-23.253],"armL":[0.99052,0.13038,-0.1369,0.91166,99.58,-17.746],"footL":[1,0,0,1,-3.405,-5.581],"earL":[0.99705,0.07669,-0.07669,0.99705,11.885,-56.91],"armR":[0.98834,-0.15172,0.15145,0.98827,-91.378,76.978],"footR":[1,0,0,0.96279,3.405,-24.296],"earR":[0.99355,-0.11323,0.11322,0.99357,-23.408,46.331]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99932,-0.03656,0.03656,0.99933,-22.114,-1.971],"chest":[0.99999,-0.00525,0.00522,0.99897,1.396,-19.637],"head":[0.99966,-0.02591,0.02572,0.99725,-11.134,-7.253],"armL":[0.99014,0.12496,-0.13959,0.84236,103.333,44.816],"footL":[1,0,0,1,-3.405,-8.372],"earL":[0.99969,0.02471,-0.02468,0.99839,-0.871,-25.025],"armR":[0.98874,-0.14566,0.14894,0.98027,-88.171,87.452],"footR":[1,0,0,0.95049,3.405,5.081],"earR":[0.99707,-0.07647,0.07619,0.99578,-19.515,30.133]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99899,-0.04478,0.04478,0.999,-26.979,14.062],"chest":[1,-0.0023,0.00229,0.99899,4.829,-9.892],"head":[0.9995,-0.0317,0.03148,0.99702,-12.987,7.365],"armL":[0.98976,0.11878,-0.1421,0.76849,106.615,110.073],"footL":[1,0,0,1,-3.405,-11.162],"earL":[0.99994,-0.01051,0.01038,0.99695,-8.839,0.547],"armR":[0.98918,-0.13727,0.14598,0.95603,-85.017,107.714],"footR":[1,0,0,0.96279,3.405,14.197],"earR":[0.9986,-0.05288,0.05252,0.99561,-16.584,23.699]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99874,-0.04994,0.04994,0.99875,-30.017,25.218],"chest":[1,0.0008,-0.00079,0.99899,7.937,-3.385],"head":[0.99937,-0.03533,0.03513,0.99729,-13.981,17.299],"armL":[0.98942,0.11372,-0.14422,0.70465,109.174,164.333],"footL":[1,0,0,1,-3.405,-13.952],"earL":[0.99979,-0.0206,0.02044,0.99711,-11.123,12.718],"armR":[0.98961,-0.12864,0.14295,0.92766,-82.225,128.065],"footR":[1,0,0,0.98754,3.405,11.83],"earR":[0.99874,-0.05006,0.04974,0.99607,-16.468,28.836]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99865,-0.0517,0.0517,0.99866,-31.05,29.066],"chest":[0.99999,0.00384,-0.00382,0.99898,10.51,-2.195],"head":[0.99933,-0.03656,0.0364,0.99791,-14.057,20.339],"armL":[0.98912,0.11137,-0.14598,0.66317,110.957,196.463],"footL":[1,0,0,1,-3.405,-16.742],"earL":[0.99999,-0.0036,0.00358,0.99922,-7.602,8.587],"armR":[0.99001,-0.12172,0.14008,0.90677,-80.012,139.839],"footR":[1,0,0,1,3.405,16.741],"earR":[0.99758,-0.06948,0.06928,0.99681,-19.474,44.644]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99874,-0.04994,0.04994,0.99875,-30.017,24.765],"chest":[0.99998,0.00663,-0.00659,0.99897,12.37,-6.97],"head":[0.99938,-0.03529,0.03519,0.99858,-13.2,15.874],"armL":[0.98885,0.11268,-0.14753,0.65177,112.06,200.158],"footL":[1,0,0,0.98754,-3.405,-13.729],"earL":[0.99936,0.03564,-0.03568,0.99925,1.296,-9.833],"armR":[0.99036,-0.11789,0.13747,0.90114,-78.489,137.912],"footR":[1,0,0,1,3.405,13.951],"earR":[0.99434,-0.10605,0.10613,0.99425,-24.08,67.671]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99899,-0.04478,0.04478,0.999,-26.979,13.278],"chest":[0.99996,0.00896,-0.00891,0.99895,13.39,-16.73],"head":[0.9995,-0.03162,0.03157,0.99911,-11.45,4.975],"armL":[0.98858,0.11776,-0.14908,0.67251,112.627,174.907],"footL":[1,0,0,0.96279,-3.405,-3.149],"earL":[0.9962,0.08672,-0.08704,0.99341,14.098,-36.896],"armR":[0.99066,-0.11764,0.13519,0.91289,-77.705,122.06],"footR":[1,0,0,1,3.405,11.16],"earR":[0.9887,-0.14952,0.14988,0.98591,-28.005,92.135]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99932,-0.03656,0.03656,0.99933,-22.114,-2.876],"chest":[0.99994,0.01068,-0.01062,0.99893,13.498,-29.111],"head":[0.99967,-0.0258,0.02577,0.99946,-8.91,-9.896],"armL":[0.98831,0.12586,-0.15068,0.72151,112.749,125.902],"footL":[1,0,0,0.95049,-3.405,-5.197],"earL":[0.99055,0.13655,-0.13704,0.9828,27.953,-65.63],"armR":[0.99092,-0.12052,0.13335,0.93792,-77.701,97],"footR":[1,0,0,1,3.405,8.37],"earR":[0.98217,-0.18745,0.1878,0.97442,-29.769,110.936]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99966,-0.02586,0.02586,0.99967,-15.715,-20.256],"chest":[0.99993,0.01168,-0.01161,0.99892,12.685,-40.983],"head":[0.99983,-0.01821,0.0182,0.99964,-5.738,-25.454],"armL":[0.98808,0.1355,-0.15223,0.78947,112.403,63.105],"footL":[1,0,0,0.96279,-3.405,-29.386],"earL":[0.9848,0.17301,-0.17338,0.97345,39.294,-89.704],"armR":[0.99109,-0.12528,0.13217,0.96691,-78.528,71.21],"footR":[1,0,0,1,3.405,5.58],"earR":[0.97782,-0.20876,0.20888,0.96649,-29.354,117.774]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99991,-0.01339,0.01339,0.99991,-8.181,-35.359],"chest":[0.99993,0.01187,-0.01181,0.99892,11.007,-49.271],"head":[0.99996,-0.00939,0.00938,0.99963,-2.141,-38.358],"armL":[0.98793,0.14466,-0.15338,0.86305,111.455,-0.606],"footL":[1,0,0,0.98754,-3.405,-61.784],"earL":[0.98202,0.18812,-0.18835,0.97132,45.209,-104.317],"armR":[0.99115,-0.13013,0.1319,0.98764,-80.225,54.677],"footR":[1,0,0,1,3.405,2.79],"earR":[0.97832,-0.20652,0.20655,0.96761,-27.355,109.489]},{"root":[1,0,0,1,0,-0.001],"hips":[1,0,0,1,0,-45.486],"chest":[0.99994,0.01126,-0.0112,0.99892,8.575,-51.775],"head":[1,0.00008,-0.00006,0.99933,1.638,-46.042],"armL":[0.98791,0.15127,-0.15378,0.92769,109.747,-52.269],"footL":[1,0,0,1,-3.405,-76.454],"earL":[0.98364,0.17968,-0.17995,0.97728,44.638,-106.566],"armR":[0.99107,-0.13326,0.13267,0.98865,-82.744,55.953],"footR":[1,0,0,1,3.405,-0.001],"earR":[0.98369,-0.17952,0.17967,0.97731,-23.697,87.397]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99991,0.01339,-0.01339,0.99991,8.279,-49.364],"chest":[0.99995,0.00989,-0.00983,0.99894,5.558,-47.761],"head":[0.99995,0.00954,-0.00948,0.9987,5.339,-47.398],"armL":[0.98805,0.15381,-0.15314,0.97138,107.213,-82.211],"footL":[1,0,0,0.98754,-3.405,-59.901],"earL":[0.9884,0.15165,-0.1519,0.98667,38.754,-96.104],"armR":[0.99085,-0.13342,0.13444,0.96314,-85.896,79.313],"footR":[1,0,0,1,3.405,-2.791],"earR":[0.99112,-0.13277,0.13293,0.98939,-17.555,56.96]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99966,0.02586,-0.02586,0.99966,16.08,-47.398],"chest":[0.99997,0.00783,-0.00779,0.99896,2.161,-38.152],"head":[0.99983,0.01835,-0.01823,0.99791,8.703,-43.072],"armL":[0.98834,0.15172,-0.15145,0.98827,103.973,-86.878],"footL":[1,0,0,0.96279,-3.405,-24.296],"earL":[0.99355,0.11323,-0.11322,0.99357,30.37,-75.957],"armR":[0.99052,-0.13038,0.1369,0.91166,-89.344,123.062],"footR":[1,0,0,1,3.405,-5.581],"earR":[0.99705,-0.07669,0.07669,0.99705,-8.701,25.919]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99932,0.03656,-0.03656,0.99933,22.844,-41.461],"chest":[0.99999,0.00525,-0.00522,0.99897,-1.381,-25.304],"head":[0.99966,0.02591,-0.02573,0.99725,11.499,-35.235],"armL":[0.98874,0.14566,-0.14894,0.98027,100.335,-69.864],"footL":[1,0,0,0.95049,-3.405,5.081],"earL":[0.99707,0.07647,-0.07619,0.99578,22.684,-52.451],"armR":[0.99014,-0.12496,0.13958,0.84236,-92.685,179.768],"footR":[1,0,0,1,3.405,-8.372],"earR":[0.99969,-0.02471,0.02468,0.99839,1.201,1.667]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99899,0.04478,-0.04478,0.999,28.074,-34.298],"chest":[1,0.0023,-0.00229,0.99899,-4.826,-12.38],"head":[0.9995,0.0317,-0.03148,0.99702,13.532,-26.872],"armL":[0.98918,0.13727,-0.14598,0.95603,96.702,-40.542],"footL":[1,0,0,0.96279,-3.405,14.197],"earL":[0.9986,0.05288,-0.05252,0.99561,18.099,-33.414],"armR":[0.98976,-0.11878,0.1421,0.76849,-95.559,238.353],"footR":[1,0,0,1,3.405,-11.162],"earR":[0.99994,0.01051,-0.01038,0.99695,8.9,-10.8]},{"root":[1,0,0,1,0,-0.001],"hips":[0.99874,0.04994,-0.04994,0.99875,31.38,-28.716],"chest":[1,-0.0008,0.00079,0.99899,-7.937,-2.525],"head":[0.99937,0.03533,-0.03513,0.99729,14.658,-20.861],"armL":[0.98961,0.12864,-0.14295,0.92766,93.442,-10.867],"footL":[1,0,0,0.98754,-3.405,11.83],"earL":[0.99874,0.05006,-0.04974,0.99608,17.826,-25.229],"armR":[0.98942,-0.11372,0.14422,0.70465,-97.751,287.151],"footR":[1,0,0,1,3.405,-13.952],"earR":[0.99979,0.0206,-0.02044,0.99711,11.354,-9.529]}],"joints":{"root":[540,1035.01],"hips":[540,855.974],"chest":[540,759.198],"head":[540,620.38],"armL":[385.784,679.238],"footL":[450.973,868.071],"earL":[333.73,207.089],"armR":[694.216,679.238],"footR":[629.027,868.071],"earR":[746.27,207.089]},"nose":[534.162,432.151],"eyes":[[418.865,408.165],[661.135,394.616]],"step":0},"turn":{"frames":[{"root":[1,0,0,1,0,0],"hips":[0.99924,0.03894,-0.0388,0.99866,24.268,-20.137],"chest":[0.99947,-0.03244,0.03233,0.99899,-30.054,18.222],"head":[0.99997,-0.00761,0.00751,0.9979,-14.947,5.34],"armL":[0.92944,0.35291,-0.36796,0.90816,273.414,-119.021],"footL":[1,0,0,1,104.261,12.818],"earL":[0.99965,0.02642,-0.02638,0.9968,-7.906,-5.618],"armR":[0.79652,-0.5838,0.57923,0.66229,-273.508,576.099],"footR":[1,0,0,1,-104.26,-12.819],"earR":[0.99973,-0.02318,0.02311,0.99922,-17.879,19.157]},{"root":[1,0,0,1,0,0],"hips":[0.99929,0.03761,-0.03748,0.99875,21.986,-22.704],"chest":[0.9994,-0.03452,0.03441,0.99897,-32.854,16.158],"head":[1,0.00028,-0.00034,0.99858,-11.643,-2.661],"armL":[0.92662,0.35858,-0.37506,0.90264,278.238,-121.96],"footL":[1,0,0,1,86.457,10.721],"earL":[0.99597,0.08973,-0.08951,0.99424,8.343,-35.23],"armR":[0.78978,-0.5917,0.58638,0.65092,-275.759,584.834],"footR":[0.99458,0.10256,-0.10383,0.9876,4.504,-67.153],"earR":[0.99985,-0.01711,0.01713,0.99925,-14.825,18.162]},{"root":[1,0,0,1,0,0],"hips":[0.99943,0.03372,-0.03361,0.99899,18.476,-29.236],"chest":[0.99934,-0.03627,0.03616,0.99895,-34.638,8.626],"head":[0.99998,0.00548,-0.00551,0.99911,-9.167,-14.378],"armL":[0.93408,0.34162,-0.35591,0.91421,260.826,-128.318],"footL":[1,0,0,1,68.654,8.623],"earL":[0.98681,0.16188,-0.16162,0.98592,28.699,-71.646],"armR":[0.79947,-0.58175,0.57605,0.6718,-275.17,556.852],"footR":[0.98382,0.17535,-0.17916,0.96296,95.023,-97.654],"earR":[0.99986,-0.01657,0.01622,0.9934,-12.802,17.686]},{"root":[1,0,0,1,0,0],"hips":[0.99962,0.02752,-0.02745,0.99933,14.201,-37.556],"chest":[0.99929,-0.03756,0.03745,0.99894,-35.074,-2.171],"head":[0.99998,0.00604,-0.00606,0.99946,-8.49,-26.439],"armL":[0.94984,0.30181,-0.31106,0.93884,222.934,-133.056],"footL":[1,0,0,1,50.85,6.525],"earL":[0.97488,0.22272,-0.22252,0.97444,47.263,-104.788],"armR":[0.82414,-0.55278,0.54725,0.72101,-269.991,496.318],"footR":[0.97847,0.20128,-0.20635,0.95072,141.594,-114.866],"earR":[0.99973,-0.02249,0.021,0.98283,-12.462,18.296]},{"root":[1,0,0,1,0,0],"hips":[0.99981,0.01946,-0.01942,0.99966,9.546,-44.759],"chest":[0.99926,-0.0383,0.03819,0.99893,-34.057,-13.211],"head":[1,0.00093,-0.00096,0.99964,-10.199,-35.218],"armL":[0.96961,0.23907,-0.24247,0.96734,168.352,-127.055],"footL":[1,0,0,1,33.047,4.427],"earL":[0.9668,0.25552,-0.25538,0.9665,57.166,-126.33],"armR":[0.85992,-0.50286,0.49809,0.7892,-256.715,411.355],"footR":[0.98382,0.17535,-0.17916,0.96296,134.122,-125.411],"earR":[0.99939,-0.03386,0.03106,0.97352,-14.247,19.45]},{"root":[1,0,0,1,0,0],"hips":[0.99995,0.01007,-0.01006,0.99991,4.769,-48.036],"chest":[0.99925,-0.03845,0.03834,0.99893,-31.734,-21.475],"head":[0.99995,-0.0096,0.00956,0.99964,-14.278,-37.773],"armL":[0.98769,0.15498,-0.15446,0.9877,102.987,-100.352],"footL":[1,0,0,1,15.244,2.33],"earL":[0.96796,0.25109,-0.25096,0.96762,53.919,-130.959],"armR":[0.90095,-0.43114,0.42763,0.86298,-231.526,313.324],"footR":[0.99458,0.10256,-0.10383,0.9876,80.038,-118.146],"earR":[0.99881,-0.04824,0.04513,0.9714,-18.274,20.483]},{"root":[1,0,0,1,0,0],"hips":[1,0,0,1,0,-45.485],"chest":[0.99927,-0.03799,0.03788,0.99893,-28.475,-24.756],"head":[0.99971,-0.02406,0.02398,0.99934,-20.097,-32.661],"armL":[0.99852,0.05427,-0.05425,0.98862,34.375,-46.077],"footL":[1,0,0,1,-2.56,0.232],"earL":[0.97787,0.20919,-0.20905,0.97732,37.924,-116.624],"armR":[0.94039,-0.33975,0.33776,0.92774,-192.133,215.274],"footR":[1,0,0,1,2.561,-76.686],"earR":[0.99801,-0.06302,0.06099,0.97733,-24.088,21.778]},{"root":[1,0,0,1,0,0],"hips":[0.99995,-0.01006,0.01007,0.99991,-4.718,-36.691],"chest":[0.99931,-0.03696,0.03685,0.99895,-24.789,-22.253],"head":[0.99919,-0.03999,0.03985,0.99871,-26.584,-20.433],"armL":[0.99835,-0.05502,0.04869,0.96341,-29.644,36.281],"footL":[1,0,0,1,-20.363,-1.866],"earL":[0.99031,0.13886,-0.13872,0.98939,14.399,-85.239],"armR":[0.97201,-0.2348,0.23437,0.97145,-139.311,129.389],"footR":[0.99458,-0.10383,0.10256,0.9876,-67.979,-3.391],"earR":[0.9971,-0.07615,0.0756,0.98667,-30.588,24.645]},{"root":[1,0,0,1,0,0],"hips":[0.99981,-0.01942,0.01946,0.99966,-9.357,-22.911],"chest":[0.99937,-0.03543,0.03532,0.99896,-21.215,-14.779],"head":[0.9985,-0.05454,0.05434,0.99792,-32.528,-3.611],"armL":[0.98655,-0.16271,0.14454,0.91263,-82.796,139.671],"footL":[1,0,0,1,-38.167,-3.964],"earL":[0.99836,0.05715,-0.05712,0.99705,-9.301,-43.547],"armR":[0.99192,-0.12566,0.12669,0.98823,-77.387,64.062],"footR":[0.98382,-0.17916,0.17535,0.96296,-108.274,73.093],"earR":[0.99629,-0.08589,0.08608,0.99356,-36.384,29.927]},{"root":[1,0,0,1,0,0],"hips":[0.99962,-0.02745,0.02752,0.99933,-13.825,-6.814],"chest":[0.99943,-0.03349,0.03338,0.99898,-18.207,-4.534],"head":[0.99786,-0.06513,0.06489,0.99726,-36.872,13.933],"armL":[0.96589,-0.25894,0.22538,0.84427,-121.903,250.93],"footL":[1,0,0,1,-55.97,-6.061],"earL":[0.99988,-0.01492,0.01473,0.9984,-27.228,-2.314],"armR":[0.99964,-0.02289,0.02524,0.98003,-13.391,21.82],"footR":[0.97847,-0.20635,0.20128,0.95072,-108.895,116.716],"earR":[0.99584,-0.09084,0.09092,0.99579,-40.339,36.855]},{"root":[1,0,0,1,0,0],"hips":[0.99943,-0.03361,0.03372,0.99899,-17.913,8.166],"chest":[0.99951,-0.03128,0.03118,0.99899,-16.046,5.498],"head":[0.99752,-0.07007,0.06984,0.99704,-38.918,28.027],"armL":[0.94159,-0.33623,0.28681,0.77139,-147.285,354.197],"footL":[1,0,0,1,-73.773,-8.159],"earL":[0.99826,-0.05875,0.05841,0.99697,-36.675,26.952],"armR":[0.99794,0.06415,-0.06062,0.95554,44.741,-0.746],"footR":[0.98382,-0.17916,0.17535,0.96296,-69.175,110.064],"earR":[0.99587,-0.09046,0.09026,0.99564,-41.86,43.37]},{"root":[1,0,0,1,0,0],"hips":[0.99929,-0.03748,0.03761,0.99875,-21.285,18.691],"chest":[0.99958,-0.02896,0.02885,0.99899,-14.801,12.367],"head":[0.99761,-0.0689,0.06874,0.99731,-38.434,35.339],"armL":[0.91971,-0.39056,0.32793,0.70838,-161.811,434.731],"footL":[1,0,0,1,-91.577,-10.257],"earL":[0.99797,-0.06352,0.06325,0.99713,-37.282,36.058],"armR":[0.9916,0.12891,-0.12437,0.92693,90.002,-10.913],"footR":[0.99458,-0.10383,0.10256,0.9876,7.555,65.402],"earR":[0.99631,-0.08556,0.08538,0.9961,-40.899,47.493]},{"root":[1,0,0,1,0,0],"hips":[0.99924,-0.0388,0.03894,0.99866,-23.517,22.366],"chest":[0.99964,-0.02667,0.02658,0.99898,-14.347,13.961],"head":[0.99803,-0.0625,0.06241,0.99792,-35.672,34.257],"armL":[0.90552,-0.42073,0.35001,0.66739,-169.105,481.706],"footL":[1,0,0,1,-109.38,-12.355],"earL":[0.99959,-0.02858,0.0285,0.99922,-29.244,22.846],"armR":[0.9856,0.16778,-0.16251,0.90585,117.46,-16.475],"footR":[1,0,0,1,109.381,12.354],"earR":[0.99693,-0.07798,0.07808,0.99682,-37.843,48.485]},{"root":[1,0,0,1,0,0],"hips":[0.99929,-0.03748,0.03761,0.99875,-24.172,18.351],"chest":[0.9997,-0.02459,0.02449,0.99897,-14.426,9.595],"head":[0.9986,-0.05275,0.05273,0.99859,-31.323,25.229],"armL":[0.90231,-0.42691,0.35461,0.65607,-171.719,489.472],"footL":[0.99458,0.10256,-0.10383,0.9876,-0.616,-66.689],"earL":[0.99933,0.03658,-0.03655,0.99925,-13.097,-8.335],"armR":[0.98352,0.17924,-0.17367,0.90017,124.532,-22.498],"footR":[1,0,0,1,91.578,10.256],"earR":[0.99753,-0.07011,0.07025,0.99423,-33.401,46.974]},{"root":[1,0,0,1,0,0],"hips":[0.99943,-0.03361,0.03372,0.99899,-22.913,7.577],"chest":[0.99974,-0.02283,0.02275,0.99895,-14.746,0.207],"head":[0.99911,-0.04208,0.04208,0.99911,-26.387,10.576],"armL":[0.91082,-0.40936,0.34214,0.67646,-169.957,457.705],"footL":[0.98382,0.17535,-0.17916,0.96296,89.903,-97.19],"earL":[0.9934,0.11449,-0.11448,0.99342,8.707,-48.332],"armR":[0.98648,0.16288,-0.15757,0.912,110.774,-29.28],"footR":[1,0,0,1,73.774,8.159],"earR":[0.99794,-0.06421,0.06356,0.98591,-28.499,44.065]},{"root":[1,0,0,1,0,0],"hips":[0.99962,-0.02746,0.02752,0.99933,-19.599,-7.494],"chest":[0.99977,-0.02154,0.02146,0.99893,-15.074,-11.871],"head":[0.99946,-0.03279,0.03279,0.99946,-21.933,-6.132],"armL":[0.92909,-0.36799,0.31154,0.72477,-161.689,391.086],"footL":[0.97847,0.20128,-0.20635,0.95072,136.474,-114.402],"earL":[0.9828,0.18445,-0.18448,0.98283,30.733,-86.482],"armR":[0.99286,0.1191,-0.11463,0.93725,77.698,-32.083],"footR":[1,0,0,1,55.971,6.061],"earR":[0.9981,-0.0615,0.05921,0.97447,-24.166,40.218]},{"root":[1,0,0,1,0,0],"hips":[0.99981,-0.01942,0.01946,0.99966,-14.358,-23.5],"chest":[0.99978,-0.0208,0.02072,0.99892,-15.311,-23.531],"head":[0.99965,-0.02649,0.02649,0.99965,-18.817,-20.955],"armL":[0.95283,-0.3031,0.26115,0.79181,-143.2,298.836],"footL":[0.98382,0.17535,-0.17916,0.96296,129.002,-124.947],"earL":[0.97345,0.22876,-0.22875,0.97348,46.022,-113.818],"armR":[0.99875,0.04969,-0.04651,0.96651,28.806,-22.708],"footR":[1,0,0,1,38.167,3.963],"earR":[0.99808,-0.06147,0.05773,0.9666,-21.352,35.056]},{"root":[1,0,0,1,0,0],"hips":[0.99995,-0.01006,0.01007,0.99991,-7.605,-37.031],"chest":[0.99979,-0.02065,0.02057,0.99892,-15.519,-31.712],"head":[0.99972,-0.02374,0.02372,0.99963,-17.438,-30.532],"armL":[0.9762,-0.21685,0.19047,0.86444,-110.854,193.813],"footL":[0.99458,0.10256,-0.10383,0.9876,74.917,-117.682],"earL":[0.97142,0.23731,-0.23722,0.97134,49.434,-124.656],"armR":[0.99905,-0.04107,0.04278,0.9875,-30.373,7.503],"footR":[1,0,0,1,20.364,1.865],"earR":[0.99802,-0.06247,0.05876,0.96773,-20.579,28.43]},{"root":[1,0,0,1,0,0],"hips":[1,0,0,1,0,-45.485],"chest":[0.99978,-0.02111,0.02103,0.99892,-15.895,-34.212],"head":[0.99971,-0.02397,0.02391,0.99933,-17.65,-32.929],"armL":[0.99332,-0.11455,0.10194,0.92827,-63.032,90.631],"footL":[1,0,0,1,-2.56,-76.221],"earL":[0.97785,0.20929,-0.2091,0.97729,40.379,-116.886],"armR":[0.98924,-0.14578,0.14612,0.98866,-92.752,64.093],"footR":[1,0,0,1,2.561,-0.232],"earR":[0.99801,-0.06293,0.06069,0.97737,-21.599,21.501]},{"root":[1,0,0,1,0,0],"hips":[0.99995,0.01007,-0.01006,0.99991,7.657,-47.696],"chest":[0.99975,-0.02214,0.02206,0.99894,-16.702,-30.284],"head":[0.99967,-0.02569,0.02558,0.99871,-18.841,-28.179],"armL":[0.99991,-0.00471,0.00167,0.97146,-1.562,2.676],"footL":[0.99458,-0.10383,0.10256,0.9876,-73.099,-2.927],"earL":[0.98822,0.15305,-0.15282,0.98667,23.065,-92.372],"armR":[0.96706,-0.25454,0.2538,0.96316,-150.925,146.642],"footR":[1,0,0,1,-15.243,-2.33],"earR":[0.99809,-0.06184,0.06122,0.98939,-23.435,16.4]},{"root":[1,0,0,1,0,0],"hips":[0.99981,0.01946,-0.01942,0.99966,14.546,-44.17],"chest":[0.99972,-0.02368,0.02359,0.99896,-18.173,-20.839],"head":[0.99963,-0.02703,0.02687,0.99791,-20.154,-18.294],"armL":[0.99474,0.10235,-0.10128,0.98821,68.09,-61.215],"footL":[0.98382,-0.17916,0.17535,0.96296,-113.394,73.557],"earL":[0.99641,0.08468,-0.08449,0.99356,4.161,-57.512],"armR":[0.93364,-0.35685,0.35533,0.91155,-198.932,247.885],"footR":[1,0,0,1,-33.046,-4.428],"earR":[0.99829,-0.05844,0.05847,0.99705,-24.889,14.629]},{"root":[1,0,0,1,0,0],"hips":[0.99962,0.02752,-0.02745,0.99933,19.975,-36.875],"chest":[0.99967,-0.02562,0.02553,0.99898,-20.417,-8.208],"head":[0.99965,-0.02629,0.0261,0.99725,-20.76,-6.681],"armL":[0.97996,0.19693,-0.19695,0.98041,138.009,-98.972],"footL":[0.97847,-0.20635,0.20128,0.95072,-114.016,117.18],"earL":[0.99971,0.02402,-0.02402,0.99576,-10.5,-22.422],"armR":[0.89341,-0.44414,0.44197,0.84202,-233.753,355.24],"footR":[1,0,0,1,-50.85,-6.525],"earR":[0.99864,-0.0521,0.05203,0.9984,-25.095,15.806]},{"root":[1,0,0,1,0,0],"hips":[0.99943,0.03372,-0.03361,0.99899,23.477,-28.647],"chest":[0.99961,-0.02783,0.02773,0.99899,-23.358,4.46],"head":[0.99975,-0.02254,0.02235,0.99701,-20.096,2.88],"armL":[0.96037,0.27205,-0.27675,0.9566,199.823,-115.22],"footL":[0.98382,-0.17916,0.17534,0.96296,-74.295,110.529],"earL":[0.99994,-0.01117,0.01099,0.9956,-17.816,2.073],"armR":[0.85284,-0.51145,0.50859,0.7679,-255.739,454.019],"footR":[1,0,0,1,-68.653,-8.623],"earR":[0.99907,-0.04304,0.04278,0.99695,-23.764,18.028]},{"root":[1,0,0,1,0,0],"hips":[0.99929,0.03761,-0.03748,0.99875,24.873,-22.364],"chest":[0.99954,-0.03015,0.03005,0.99899,-26.717,14.035],"head":[0.99987,-0.0159,0.01575,0.99729,-18.034,7.361],"armL":[0.94179,0.32426,-0.33479,0.9287,246.519,-118.81],"footL":[0.99458,-0.10383,0.10256,0.9876,2.434,65.866],"earL":[0.99994,-0.01049,0.01033,0.99607,-16.933,8.293],"armR":[0.81869,-0.5576,0.55391,0.70386,-267.758,530.852],"footR":[1,0,0,1,-86.456,-10.721],"earR":[0.99946,-0.03265,0.03242,0.99711,-21.142,19.369]}],"joints":{"root":[540,1035.011],"hips":[540,855.975],"chest":[540,759.198],"head":[549.624,620.006],"armL":[444.911,688.936],"footL":[473.069,874.138],"earL":[384.925,221.145],"armR":[676.792,667.919],"footR":[606.932,862.005],"earR":[695.076,193.033]},"nose":[718.136,425.45],"eyes":[[617.341,409.869],[799.481,379.811]],"step":213.641}},manifest={"shadow":{"id":"shadow","revision":1,"file":"assets/shadow.webp","origin":"矢量足底影","canvas":[1080,1080],"crop":[226,970,628,108],"eyes":[540,351],"foot":[540,1038],"z":0,"bytes":13418,"fallback":"显示名称，暂停导出并重试"},"feet":{"id":"feet","revision":1,"file":"assets/feet.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[374,802,332,243],"eyes":[540,351],"foot":[540,1038],"z":1,"bytes":16034,"fallback":"显示名称，暂停导出并重试"},"gingham":{"id":"gingham","revision":1,"file":"assets/gingham.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[277,572,519,347],"eyes":[540,351],"foot":[540,1038],"z":2,"bytes":36682,"fallback":"显示名称，暂停导出并重试"},"sailor":{"id":"sailor","revision":1,"file":"assets/sailor.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[277,572,519,347],"eyes":[540,351],"foot":[540,1038],"z":3,"bytes":40934,"fallback":"显示名称，暂停导出并重试"},"redcoat":{"id":"redcoat","revision":1,"file":"assets/redcoat.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[286,578,508,351],"eyes":[540,351],"foot":[540,1038],"z":4,"bytes":40534,"fallback":"显示名称，暂停导出并重试"},"paws-cream":{"id":"paws-cream","revision":1,"file":"assets/paws-cream.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[283,665,512,186],"eyes":[540,351],"foot":[540,1038],"z":5,"bytes":21988,"fallback":"显示名称，暂停导出并重试"},"paws-mint":{"id":"paws-mint","revision":1,"file":"assets/paws-mint.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[282,665,513,186],"eyes":[540,351],"foot":[540,1038],"z":6,"bytes":24728,"fallback":"显示名称，暂停导出并重试"},"head-cream":{"id":"head-cream","revision":1,"file":"assets/head-cream.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[63,86,966,602],"eyes":[540,351],"foot":[540,1038],"z":7,"bytes":202150,"fallback":"显示名称，暂停导出并重试"},"head-mint":{"id":"head-mint","revision":1,"file":"assets/head-mint.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[63,86,966,601],"eyes":[540,351],"foot":[540,1038],"z":8,"bytes":223268,"fallback":"显示名称，暂停导出并重试"},"rose":{"id":"rose","revision":1,"file":"assets/rose.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[296,395,496,108],"eyes":[540,351],"foot":[540,1038],"z":9,"bytes":11420,"fallback":"显示名称，暂停导出并重试"},"round-amber":{"id":"round-amber","revision":1,"file":"assets/round-amber.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[351,297,375,164],"eyes":[540,351],"foot":[540,1038],"z":10,"bytes":8506,"fallback":"显示名称，暂停导出并重试"},"round-jade":{"id":"round-jade","revision":1,"file":"assets/round-jade.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[351,297,375,164],"eyes":[540,351],"foot":[540,1038],"z":11,"bytes":8820,"fallback":"显示名称，暂停导出并重试"},"almond-amber":{"id":"almond-amber","revision":1,"file":"assets/almond-amber.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[357,313,385,138],"eyes":[540,351],"foot":[540,1038],"z":12,"bytes":8322,"fallback":"显示名称，暂停导出并重试"},"almond-jade":{"id":"almond-jade","revision":1,"file":"assets/almond-jade.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[357,313,385,138],"eyes":[540,351],"foot":[540,1038],"z":13,"bytes":8482,"fallback":"显示名称，暂停导出并重试"},"daisy":{"id":"daisy","revision":1,"file":"assets/daisy.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[238,232,126,106],"eyes":[540,351],"foot":[540,1038],"z":14,"bytes":4156,"fallback":"显示名称，暂停导出并重试"},"ribbon":{"id":"ribbon","revision":1,"file":"assets/ribbon.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1080,1080],"crop":[628,80,264,204],"eyes":[540,351],"foot":[540,1038],"z":15,"bytes":11142,"fallback":"显示名称，暂停导出并重试"},"room":{"id":"room","revision":1,"file":"assets/room.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1152,969],"crop":[0,0,1152,969],"eyes":null,"foot":null,"z":0,"bytes":92224,"fallback":"保留文字，允许重试"},"lit":{"id":"lit","revision":1,"file":"assets/lit.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1152,969],"crop":[0,0,1152,969],"eyes":null,"foot":null,"z":0,"bytes":92010,"fallback":"保留文字，允许重试"},"counter":{"id":"counter","revision":1,"file":"assets/counter.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1152,959],"crop":[0,0,1152,959],"eyes":null,"foot":null,"z":0,"bytes":47322,"fallback":"保留文字，允许重试"},"shop":{"id":"shop","revision":1,"file":"assets/shop.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1152,959],"crop":[0,0,1152,959],"eyes":null,"foot":null,"z":0,"bytes":64246,"fallback":"保留文字，允许重试"},"fitting":{"id":"fitting","revision":1,"file":"assets/fitting.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[1040,1231],"crop":[0,0,1040,1231],"eyes":null,"foot":null,"z":0,"bytes":75354,"fallback":"保留文字，允许重试"},"rabbit":{"id":"rabbit","revision":1,"file":"assets/rabbit.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[720,720],"crop":[44,78,645,610],"eyes":null,"foot":null,"z":0,"bytes":93502,"fallback":"保留文字，允许重试"},"panda":{"id":"panda","revision":1,"file":"assets/panda.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[720,720],"crop":[16,68,586,615],"eyes":null,"foot":null,"z":0,"bytes":97452,"fallback":"保留文字，允许重试"},"alpaca":{"id":"alpaca","revision":1,"file":"assets/alpaca.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[720,720],"crop":[130,14,426,669],"eyes":null,"foot":null,"z":0,"bytes":71402,"fallback":"保留文字，允许重试"},"boss":{"id":"boss","revision":1,"file":"assets/boss.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[720,720],"crop":[9,0,619,648],"eyes":null,"foot":null,"z":0,"bytes":76582,"fallback":"保留文字，允许重试"},"visitor":{"id":"visitor","revision":1,"file":"assets/visitor.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[540,540],"crop":[62,62,419,473],"eyes":null,"foot":null,"z":0,"bytes":55566,"fallback":"保留文字，允许重试"},"friend":{"id":"friend","revision":1,"file":"assets/friend.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[540,540],"crop":[60,36,418,499],"eyes":null,"foot":null,"z":0,"bytes":55248,"fallback":"保留文字，允许重试"},"torn":{"id":"torn","revision":1,"file":"assets/torn.webp","origin":"Blender • 第一份工资/art/layers.py","canvas":[540,540],"crop":[60,56,422,422],"eyes":null,"foot":null,"z":0,"bytes":19290,"fallback":"保留文字，允许重试"},"city":{"id":"city","revision":1,"file":"assets/city.webp","origin":"绒城人生/全城地图/绒城六区全景-无标牌.png","canvas":[4740,3000],"crop":[0,0,4740,3000],"eyes":null,"foot":null,"z":0,"bytes":438108,"fallback":"保留文字，允许重试"},"lake":{"id":"lake","revision":1,"file":"assets/lake.webp","origin":"绒城人生/绒安里/高清原图/03_街区和湖畔.png","canvas":[3072,1973],"crop":[0,0,3072,1973],"eyes":null,"foot":null,"z":0,"bytes":268220,"fallback":"保留文字，允许重试"},"lane":{"id":"lane","revision":1,"file":"assets/lane.webp","origin":"Blender • 第一份工资/art/lane.py","canvas":[1848,1158],"crop":[0,0,1848,1158],"eyes":null,"foot":null,"z":0,"bytes":195842,"fallback":"保留文字，允许重试"},"dusk":{"id":"dusk","revision":1,"file":"assets/dusk.webp","origin":"Blender • 第一份工资/art/lane.py","canvas":[1848,1158],"crop":[0,0,1848,1158],"eyes":null,"foot":null,"z":0,"bytes":180968,"fallback":"保留文字，允许重试"},"daylight":{"id":"daylight","file":"assets/daylight.webp","revision":1,"origin":"Blender walkstage.py","canvas":[3840,2291],"crop":[0,0,3840,2291],"bytes":665656},"evening":{"id":"evening","file":"assets/evening.webp","revision":1,"origin":"Blender walkstage.py","canvas":[3840,2291],"crop":[0,0,3840,2291],"bytes":651036},"front-earl-cream":{"id":"front-earl-cream","file":"assets/front-earl-cream.webp","revision":1,"origin":"Blender rig.py","canvas":[1080,1080],"crop":[63,137,319,551],"bytes":46494},"front-earl-mint":{"id":"front-earl-mint","file":"assets/front-earl-mint.webp","revision":1,"origin":"Blender rig.py","canvas":[1080,1080],"crop":[63,137,319,551],"bytes":51838},"front-earr-cream":{"id":"front-earr-cream","file":"assets/front-earr-cream.webp","revision":1,"origin":"Blender rig.py","canvas":[1080,1080],"crop":[678,113,351,538],"bytes":46052},"front-earr-mint":{"id":"front-earr-mint","file":"assets/front-earr-mint.webp","revision":1,"origin":"Blender rig.py","canvas":[1080,1080],"crop":[678,113,351,538],"bytes":50846},"front-head-cream":{"id":"front-head-cream","file":"assets/front-head-cream.webp","revision":1,"origin":"Blender rig.py","canvas":[1080,1080],"crop":[210,86,660,559],"bytes":130198},"front-head-mint":{"id":"front-head-mint","file":"assets/front-head-mint.webp","revision":1,"origin":"Blender rig.py","canvas":[1080,1080],"crop":[210,86,660,559],"bytes":147220},"lilac":{"id":"lilac","file":"assets/lilac.webp","revision":1,"origin":"Blender rig.py","canvas":[1080,1080],"crop":[278,572,518,345],"bytes":27672},"sky":{"id":"sky","file":"assets/sky.webp","revision":1,"origin":"Blender rig.py","canvas":[1080,1080],"crop":[278,572,518,345],"bytes":26264},"rail":{"id":"rail","file":"assets/rail.webp","revision":1,"origin":"Blender walkstage.py","canvas":[3840,2291],"crop":[0,0,3840,2291],"bytes":157566},"side-almond-amber":{"id":"side-almond-amber","file":"assets/side-almond-amber.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[554,295,289,159],"bytes":3314},"side-almond-jade":{"id":"side-almond-jade","file":"assets/side-almond-jade.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[554,295,289,159],"bytes":3402},"side-arml-cream":{"id":"side-arml-cream","file":"assets/side-arml-cream.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[377,675,137,187],"bytes":3236},"side-arml-mint":{"id":"side-arml-mint","file":"assets/side-arml-mint.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[377,675,137,187],"bytes":3724},"side-armr-cream":{"id":"side-armr-cream","file":"assets/side-armr-cream.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[664,650,139,183],"bytes":3152},"side-armr-mint":{"id":"side-armr-mint","file":"assets/side-armr-mint.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[664,650,139,183],"bytes":3644},"side-daisy":{"id":"side-daisy","file":"assets/side-daisy.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[426,242,112,110],"bytes":1522},"side-earl-cream":{"id":"side-earl-cream","file":"assets/side-earl-cream.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[210,149,232,558],"bytes":10420},"side-earl-mint":{"id":"side-earl-mint","file":"assets/side-earl-mint.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[210,149,232,558],"bytes":11720},"side-earr-cream":{"id":"side-earr-cream","file":"assets/side-earr-cream.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[638,100,344,518],"bytes":11044},"side-earr-mint":{"id":"side-earr-mint","file":"assets/side-earr-mint.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[638,100,344,518],"bytes":12708},"side-footl":{"id":"side-footl","file":"assets/side-footl.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[406,807,185,243],"bytes":2892},"side-footr":{"id":"side-footr","file":"assets/side-footr.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[540,795,185,243],"bytes":2908},"side-gingham":{"id":"side-gingham","file":"assets/side-gingham.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[302,571,475,353],"bytes":11670},"side-head-cream":{"id":"side-head-cream","file":"assets/side-head-cream.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[247,86,613,558],"bytes":24184},"side-head-mint":{"id":"side-head-mint","file":"assets/side-head-mint.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[247,86,613,558],"bytes":28752},"side-lilac":{"id":"side-lilac","file":"assets/side-lilac.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[304,571,485,353],"bytes":8910},"side-redcoat":{"id":"side-redcoat","file":"assets/side-redcoat.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[308,575,469,355],"bytes":11354},"side-ribbon":{"id":"side-ribbon","file":"assets/side-ribbon.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[693,67,210,194],"bytes":3164},"side-rose":{"id":"side-rose","file":"assets/side-rose.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[489,377,387,134],"bytes":2992},"side-round-amber":{"id":"side-round-amber","file":"assets/side-round-amber.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[542,283,287,181],"bytes":3504},"side-round-jade":{"id":"side-round-jade","file":"assets/side-round-jade.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[542,283,287,181],"bytes":3608},"side-sailor":{"id":"side-sailor","file":"assets/side-sailor.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[302,571,475,353],"bytes":11224},"side-sky":{"id":"side-sky","file":"assets/side-sky.webp","revision":1,"origin":"Blender rig.py","canvas":[550,550],"crop":[304,571,473,353],"bytes":8440}},assets={"shadow":"assets/shadow.webp","feet":"assets/feet.webp","gingham":"assets/gingham.webp","sailor":"assets/sailor.webp","redcoat":"assets/redcoat.webp","paws-cream":"assets/paws-cream.webp","paws-mint":"assets/paws-mint.webp","head-cream":"assets/head-cream.webp","head-mint":"assets/head-mint.webp","rose":"assets/rose.webp","round-amber":"assets/round-amber.webp","round-jade":"assets/round-jade.webp","almond-amber":"assets/almond-amber.webp","almond-jade":"assets/almond-jade.webp","daisy":"assets/daisy.webp","ribbon":"assets/ribbon.webp","room":"assets/room.webp","lit":"assets/lit.webp","counter":"assets/counter.webp","shop":"assets/shop.webp","fitting":"assets/fitting.webp","rabbit":"assets/rabbit.webp","panda":"assets/panda.webp","alpaca":"assets/alpaca.webp","boss":"assets/boss.webp","visitor":"assets/visitor.webp","friend":"assets/friend.webp","torn":"assets/torn.webp","city":"assets/city.webp","lake":"assets/lake.webp","lane":"assets/lane.webp","dusk":"assets/dusk.webp","daylight":"assets/daylight.webp","evening":"assets/evening.webp","front-earl-cream":"assets/front-earl-cream.webp","front-earl-mint":"assets/front-earl-mint.webp","front-earr-cream":"assets/front-earr-cream.webp","front-earr-mint":"assets/front-earr-mint.webp","front-head-cream":"assets/front-head-cream.webp","front-head-mint":"assets/front-head-mint.webp","lilac":"assets/lilac.webp","sky":"assets/sky.webp","rail":"assets/rail.webp","side-almond-amber":"assets/side-almond-amber.webp","side-almond-jade":"assets/side-almond-jade.webp","side-arml-cream":"assets/side-arml-cream.webp","side-arml-mint":"assets/side-arml-mint.webp","side-armr-cream":"assets/side-armr-cream.webp","side-armr-mint":"assets/side-armr-mint.webp","side-daisy":"assets/side-daisy.webp","side-earl-cream":"assets/side-earl-cream.webp","side-earl-mint":"assets/side-earl-mint.webp","side-earr-cream":"assets/side-earr-cream.webp","side-earr-mint":"assets/side-earr-mint.webp","side-footl":"assets/side-footl.webp","side-footr":"assets/side-footr.webp","side-gingham":"assets/side-gingham.webp","side-head-cream":"assets/side-head-cream.webp","side-head-mint":"assets/side-head-mint.webp","side-lilac":"assets/side-lilac.webp","side-redcoat":"assets/side-redcoat.webp","side-ribbon":"assets/side-ribbon.webp","side-rose":"assets/side-rose.webp","side-round-amber":"assets/side-round-amber.webp","side-round-jade":"assets/side-round-jade.webp","side-sailor":"assets/side-sailor.webp","side-sky":"assets/side-sky.webp"};
 /* 绒城人生 · 第一周规则参考实现。纯函数，无网络、渲染或存储依赖。 */
 'use strict'
 function makeWeek(cfg){
@@ -351,8 +482,97 @@ if(typeof module!=='undefined')module.exports=makeWeek
 
 
 ;
+/* V1.1 neighbourhood. Its ledger is scoped to the resident, independent of weekly cash. */
+function streetModel(C){
+ const places=[
+  ['flowers','花信花店',-11.21,'flower','雏菊、玫瑰，还有向日葵'],
+  ['coffee','弄堂咖啡',-7.68,'cup','记住配方，亲手给客人冲一杯'],
+  ['bread','云朵面包',-4.15,'bread','刚出炉的面包，挑一只带走'],
+  ['home','绒安里小屋',0,'home','换衣服、看日记、收信'],
+  ['shop','半句礼物店',4.15,'gift','店长半句与同事栗子都在'],
+  ['atelier','棉花裁缝铺',7.68,'dress','试穿新衣，花纽扣带回家'],
+  ['tea','阿绒茶室',11.21,'leaf','来一杯带着花香的茶']
+ ].map(([id,title,x,icon,hint])=>({id,title,x,icon,hint}))
+ const goods={
+  daisy:['flowers','小雏菊','白色小花，送给新朋友','flower'],
+  rose:['flowers','玫瑰','绯红的花瓣，香气很浓','rosebud'],
+  sun:['flowers','向日葵','金色的花盘，总朝着太阳','sun'],
+  roll:['bread','牛角包','弯月形，酥酥的黄油味','bread'],
+  toast:['bread','奶油吐司','方方正正，松软不掉渣','loaf'],
+  donut:['bread','草莓甜圈','粉色糖霜，中间有个洞','donut'],
+  jasmine:['tea','茉莉茶','白色小花，清香不加糖','leaf'],
+  osmanthus:['tea','桂花茶','金色花瓣，蜜一样甜','flower'],
+  lemon:['tea','柠檬茶','酸酸的冰饮，浮着柠檬片','lemon']
+ }
+ const letters=[
+  ['栗子','panda','shop','新同事第一天上班。我想把白色的小花放在她的收银台上，别太香。',['daisy'],'她说，这朵小花跟你耳朵上的很像。'],
+  ['眼镜熊','friend','coffee','能带一份弯得像月亮的面包吗？再来一杯酸酸的冰茶，今晚要值夜班。',['roll','lemon'],'第一口好酸！好了，我已经醒了。'],
+  ['棉花师傅','visitor','atelier','我想做一件阳光色的裙子。找一朵会追着太阳跑的花，再带杯金色花瓣的甜茶吧。',['sun','osmanthus'],'这下我知道，裙摆应该绣什么颜色了。'],
+  ['阿绒','alpaca','tea','来喝茶的朋友刚拔完牙。请带不掉渣的软面包，再给桌子添一枝红色的花。',['toast','rose'],'那枝玫瑰被插在了我最喜欢的茶壶里。'],
+  ['半句','boss','flowers','我在花店躲雨。来个带洞的粉色点心，配不加糖的花茶。别告诉栗子我爱吃甜的。',['donut','jasmine'],'我只吃了一半。另一半？也是我吃的。'],
+  ['烘焙师','rabbit','bread','店里要拍一张夏日海报。来杯有冰块的水果茶，再带一朵金色的大花。',['lemon','sun'],'橱窗里挂上新海报了，右下角有你的名字。']
+ ].map(([who,portrait,to,text,want,reply])=>({who,portrait,to,text,want,reply}))
+ const fabrics={sky:['晴空雏菊裙',4],lilac:['紫芋爱心裙',8]}
+ for(const [k,[name]]of Object.entries(fabrics)){C.look.outfit[k]=name;if(!C.locked.includes(k))C.locked.push(k)}
+ const menu=[
+  ['桂花拿铁','milk','gold','visitor','暖牛奶打底，撒一层金色小花。'],
+  ['可可厚乳','milk','cocoa','panda','想喝热牛奶，顶上铺满巧克力粉。'],
+  ['冰柠美式','ice','fruit','friend','多放冰块，再加一片柠檬。'],
+  ['桂花冰萃','ice','gold','boss','冰的。要那种秋天满弄堂都是的花香。'],
+  ['燕麦摩卡','oat','cocoa','rabbit','我不喝牛奶。麦香和巧克力是我的最爱。'],
+  ['柠香燕麦咖啡','oat','fruit','alpaca','来点燕麦，再来一片黄澄澄的酸果子。']
+ ]
+ const ingredients={milk:'热牛奶',ice:'冰块',oat:'燕麦奶',gold:'桂花',cocoa:'可可粉',fruit:'柠檬'}
+ const blank=()=>({version:1,buttons:0,wardrobe:[],sent:0,bag:[],cups:0,perfect:0,streak:0,best:0})
+ const data=s=>s.street||blank(),order=s=>letters[data(s).sent%letters.length]
+ const drink=s=>menu[data(s).cups%menu.length]
+ const canSend=s=>order(s).want.every(k=>data(s).bag.includes(k))&&data(s).bag.length===order(s).want.length
+ function zone(s){
+  const h=data(s),center=[.54,.68,.43,.72,.38,.62][h.cups%6]
+  return {center,radius:Math.max(.083,.155-h.streak*.014),speed:Math.min(1.1,.55+.049*h.streak)}
+ }
+ function check(h){
+  if(!h)return
+  if(h.version!==1)throw Error('VERSION')
+  const list=(arr,options)=>Array.isArray(arr)&&arr.every(v=>Object.hasOwn(options,v))&&new Set(arr).size===arr.length
+  if(!['buttons','cups','perfect','sent','streak','best'].every(k=>Number.isSafeInteger(h[k])&&h[k]>=0)||h.perfect>h.cups||h.best<h.streak||h.best>h.perfect||!list(h.bag,goods)||h.bag.length>2||!list(h.wardrobe,fabrics))throw Error('DAMAGED')
+ }
+ function apply(s,c){
+  const h=s.street??=blank(),r=s.currentRun
+  const need=v=>{if(!v)throw Error('STREET')}
+  need(r&&c.run===r.runId)
+  if(c.type==='bag'){
+   need(Object.hasOwn(goods,c.item))
+   if(h.bag.includes(c.item))h.bag.splice(h.bag.indexOf(c.item),1)
+   else{need(h.bag.length<2);h.bag.push(c.item)}
+  }else if(c.type==='deliver'){
+   need(c.number===h.sent&&canSend(s)&&c.shop===order(s).to)
+   h.buttons+=order(s).want.length===1?2:4;h.bag=[];h.sent++
+   if(h.sent%letters.length===0)h.buttons+=3
+  }else if(c.type==='brew'){
+   const [,base,flavor]=drink(s),z=zone(s)
+   need(h.cups===c.number&&base===c.base&&flavor===c.flavor&&Number.isFinite(c.fill)&&c.fill>=0&&c.fill<=1)
+   const perfect=Math.abs(c.fill-z.center)<=z.radius
+   h.streak=perfect?h.streak+1:0;h.best=Math.max(h.best,h.streak)
+   if(perfect)h.perfect++
+   h.buttons+=perfect?(h.streak>=3?4:3):1;h.cups++
+  }else if(c.type==='tailor'){
+   need(Object.hasOwn(fabrics,c.item))
+   if(!h.wardrobe.includes(c.item)){
+    const cost=fabrics[c.item][1]
+    need(h.buttons>=cost);h.buttons-=cost;h.wardrobe.push(c.item)
+   }
+   r.wear.outfit=c.item
+  }else throw Error('COMMAND')
+  check(h)
+ }
+ return {places,goods,letters,menu,ingredients,fabrics,check,data,order,drink,canSend,apply,zone}
+}
+if(typeof module!=='undefined')module.exports=streetModel
+
+;
 /* No I/O here. The caller assigns ids and timestamps. */
-function createModel(C, rules){
+function createModel(C, rules, town=null){
  const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k)
  const dims=Object.keys(C.look), base=Object.fromEntries(dims.map(k=>[k,Object.keys(C.look[k])[0]]))
  const copy=o=>JSON.parse(JSON.stringify(o))
@@ -371,7 +591,9 @@ function createModel(C, rules){
   const r=s.currentRun
   return r?rules.replay(s.resident.trait,s.resident.starterLook,r.actions.map(a=>a.choiceId)):rules.start('soft',base)
  }
+ function owned(s){return [...stats(s).inventory,...(s.street?.wardrobe||[])]}
  function check(s){
+  town?.check(s.street)
   must(s.schemaVersion===1,'VERSION')
   must(Number.isSafeInteger(s.revision)&&s.revision>=0&&Array.isArray(s.album)&&s.settings&&Object.keys(empty().settings).every(k=>typeof s.settings[k]==='boolean'))
   const r=s.currentRun,b=s.resident
@@ -380,7 +602,7 @@ function createModel(C, rules){
   must(r.chapterId===C.chapterId&&r.contentVersion===C.contentVersion,'VERSION')
   must(r.step===r.actions.length&&r.actions.every((a,i)=>a.day===i+1&&a.runId===r.runId&&a.commandId&&C.days[i]?.id===a.eventId)&&new Set(r.actions.map(a=>a.commandId)).size===r.step)
   const h=stats(s)
-  must(look(r.wear,h.inventory)&&['map','event','receipt','complete'].includes(r.phase))
+  must(look(r.wear,owned(s))&&['map','event','receipt','complete'].includes(r.phase))
   must((r.phase==='complete')===(r.step===7))
   if(r.phase==='receipt')must(r.receipt?.commandId===r.actions.at(-1)?.commandId&&r.receipt?.day===r.step&&r.step>0)
   if(r.draft)validateDraft(r,r.draft)
@@ -406,7 +628,7 @@ function createModel(C, rules){
   if(e)Object.assign(text,{wishMet:e.wishMet,face:e.face,letter:e.letter,say:h.journal[6].say,wallet:h.wallet,
    wish:h.goal==='coat'?'草莓红外套':'小夜灯',events:[h.fork==='help'?'陪栗子补好了一枚蝴蝶结。':'留下赶完急单，坐上末班车。',h.journal[5].id==='photo'?'收工后和栗子拍了合影。':'又接了一份客人点名的回访单。'],
    journal:copy(h.journal),letters:rules.letters(rules.replay(b.trait,b.starterLook,r.actions.slice(0,5).map(a=>a.choiceId)))})
-  return {cardId:kind+'-'+r.runId,runId:r.runId,kind,lookSnapshot:copy(r.wear),endingId:e?.id||null,textSnapshot:text,badges:[...h.badges],items:[...h.inventory],templateVersion:'1.0.0',finishedAt:kind==='ending'?at:null,createdAt:at,mailReadAt:null}
+  return {cardId:kind+'-'+r.runId,runId:r.runId,kind,lookSnapshot:copy(r.wear),endingId:e?.id||null,textSnapshot:text,badges:[...h.badges],items:[...h.inventory,...(s.street?.wardrobe||[]).filter(k=>r.wear.outfit===k)],templateVersion:'1.0.0',finishedAt:kind==='ending'?at:null,createdAt:at,mailReadAt:null}
  }
  function apply(prev,c){
   const s=copy(check(prev)),r=s.currentRun
@@ -425,7 +647,8 @@ function createModel(C, rules){
     case 'enter':must(r.phase==='map');r.phase='event';break
     case 'leave':must(r.phase==='event');r.phase='map';break
     case 'next':must(r.phase==='receipt');r.phase='map';break
-    case 'wear':must(look(c.look,stats(s).inventory),'LOOK');r.wear=copy(c.look);break
+    case 'bag':case 'deliver':case 'brew':case 'tailor':must(town);town.apply(s,c);break
+    case 'wear':must(look(c.look,owned(s)),'LOOK');r.wear=copy(c.look);break
     case 'draft':
      must(r.phase==='event');validateDraft(r,c.draft)
      if(r.draft?.ask)must(c.draft.ask===r.draft.ask,'LOCKED')
@@ -462,14 +685,14 @@ function createModel(C, rules){
   if(s.schemaVersion===0){s.settings={...empty().settings,...s.settings};s.schemaVersion=1;s.commands??={};for(const a of s.album||[])a.templateVersion??='1.0.0'}
   return check(s)
  }
- return {apply,check,migrate,name,look,base,dayKey,dims,stats,card,empty}
+ return {apply,owned,check,migrate,name,look,base,dayKey,dims,stats,card,empty}
 }
 if(typeof module!=='undefined')module.exports=createModel
 
 ;
 const uid=()=>Array.from(crypto.getRandomValues(new Uint32Array(4)),x=>x.toString(36)).join('-')
 const iso=()=>new Date().toISOString()
-const DAY=86400000,BUILD='1.0.0'
+const DAY=86400000,BUILD='1.1.0'
 const tracking={
  session_start:['entry'],look_change:['slot','before','after'],resident_sign:['trait'],wish_set:['goal'],
  clue_read:['question'],order_submit:['question','gift','note','score'],day_commit:['day','choice','status'],
@@ -605,10 +828,12 @@ async function compose(look,shadow=true,side=1080){
 async function drawDoll(cv,l){
  cv.dataset.ready='pending'
  const ticket=cv._version=(cv._version||0)+1
+ attachPuppet(cv,l,ticket);playMotion()
  const group=cv.parentNode
  try{
   const next=await compose(l,!cv.hasAttribute('data-shop'),cv.width)
   if(ticket!==cv._version||!cv.isConnected)return
+  if(actors.some(a=>a.cv===cv&&a.front&&a.last))return
   const ctx=cv.getContext('2d');ctx.clearRect(0,0,cv.width,cv.height);ctx.drawImage(next,0,0)
   cv.dataset.ready='yes'
   group.querySelector('.broken')?.remove()
@@ -628,7 +853,7 @@ function roundBox(c,x,y,w,h,r,fill,stroke=null,line=3){
 function fillCrop(c,img,x,y,w,h,u=.5){
  const sc=Math.max(w/img.width,h/img.height);c.drawImage(img,x-(img.width*sc-w)*u,y-(img.height*sc-h)*.5,img.width*sc,img.height*sc)
 }
-const stickers={rain:'雨滴',envelope:'存钱信封',photo:'栗子合影',lamp:'星星小灯',ribbon:'手缝蝴蝶结',redcoat:'草莓红外套'}
+const stickers={sky:'晴空雏菊裙',lilac:'紫芋爱心裙',rain:'雨滴',envelope:'存钱信封',photo:'栗子合影',lamp:'星星小灯',ribbon:'手缝蝴蝶结',redcoat:'草莓红外套'}
 async function printCard(a,back=false){
  const cv=document.createElement('canvas');cv.width=1080;cv.height=1440
  const g=cv.getContext('2d'),s=a.textSnapshot
@@ -782,10 +1007,10 @@ function titleTag(t){return '<span class="eyebrow">'+t+'</span>'}
 function headTitle(t){return '<h2>'+t+'</h2>'}
 function homeNav(){return '<nav class="dock">'+[['edit','dress','衣橱'],['journal','book','日记'],['album','photo','相册'],['mail','mail','信箱']].map(([id,k,t])=>btn(id,icon(k)+t+(id==='mail'?mailDot():''))).join('')+'</nav>'}
 function door(){
- return '<section class="door">'+pic('dusk','','cover')+'<div class="brand"><span>✦　绒 安 里　✦</span><h1>绒城人生</h1><b>第 一 份 工 资</b></div>'+tool('settings','gear','设定','corner')+'<div class="welcome">'+(current()?doll(current().wear,'portrait',720):'')+'<div>'+(current()?headTitle('欢迎回来，'+save.resident.name)+'<p>第 '+(save.album.length-Number(current().phase==='complete'))+' 周'+' · '+(current().phase==='complete'?'这一周已经装进相册':'周'+days[current().step-Number(current().phase==='receipt')])+'</p>'+primary('resume','继续生活')+homeNav():headTitle('在这里，遇见第一只小兔。')+primary('start','打开衣橱','dress'))+'</div></div></section>'
+ return '<section class="door">'+pic('dusk','','cover')+'<div class="brand"><span>✦　绒 安 里　✦</span><h1>绒城人生</h1><b>第 一 份 工 资</b></div>'+tool('settings','gear','设定','corner')+'<div class="welcome">'+(current()?doll(current().wear,'portrait',720):'')+'<div>'+(current()?headTitle('欢迎回来，'+save.resident.name)+'<p>第 '+(save.album.length-Number(current().phase==='complete'))+' 周'+' · '+(current().phase==='complete'?'这一周已经装进相册':'周'+days[current().step-Number(current().phase==='receipt')])+'</p>'+primary('resume','继续生活')+btn('stroll',icon('pin',18)+'去逛绒安里','pill directWalk')+homeNav():headTitle('在这里，遇见第一只小兔。')+primary('start','打开衣橱','dress'))+'</div></div></section>'
 }
 const tabNames=['毛色','眼睛','腮红','穿搭','头饰'],tabs=['fur','eye','cheek','outfit','head']
-const lockHint={ribbon:'周三陪栗子缝好蝴蝶结，周六收到回礼。',redcoat:'周日花 45 枚金币买下外套。'}
+const lockHint={lilac:'去棉花裁缝铺，用 8 枚纽扣换这件裙子。',sky:'去棉花裁缝铺，用 4 枚纽扣换这件裙子。',ribbon:'周三陪栗子缝好蝴蝶结，周六收到回礼。',redcoat:'周日花 45 枚金币买下外套。'}
 function thumbnail(k,v,l){
  if(k==='eye')return '<i class="eyeclip">'+pic(v+'-'+l.iris)+'</i>'
  if(k==='iris'||k==='fur'||k==='cheek')return '<i class="swatch '+v+'"></i>'
@@ -794,25 +1019,20 @@ function thumbnail(k,v,l){
 }
 function trays(){
  let l=editor.look
- const inv=current()?progress().inventory:[]
+ const inv=current()?M.owned(save):[]
  return '<div class="tabs">'+tabs.map((k,i)=>btn('tab:'+k,icon(['paw','eye','heart','dress','bow'][i],20)+tabNames[i],k===editor.tab?'selected':'','aria-pressed="'+(k===editor.tab)+'"')).join('')+'</div><div class="options '+(editor.tab==='eye'?'four':'')+'">'+(editor.tab==='eye'?['eye','iris']:[editor.tab]).map(k=>Object.entries(C.look[k]).map(([v,t])=>{
   const locked=C.locked.includes(v)&&!inv.includes(v)
   return btn((locked?'lock:':'pick:'+k+':')+v,thumbnail(k,v,l)+'<span>'+t+'</span>'+(locked?'<i class="lock">'+icon('lock',15)+'</i>':l[k]===v?'<i class="chosen">'+icon('ok',13)+'</i>':''),'tile '+(l[k]===v?'on ':'')+(locked?'locked':''),'aria-label="'+t+(locked?'，尚未解锁':'')+'" aria-pressed="'+(l[k]===v)+'"')
  }).join('')).join('')+'</div>'
 }
 function closet(){
- return '<section class="fitting"><div class="mirror">'+pic('fitting','','cover')+header(current()?'我的衣橱':'绒城人生 · 初见')+(!current()?'<div class="opening">我九点上班。先帮我写个名字？</div>':'')+doll(editor.look,editor.near?'closeup':'')+'<div class="sideTools">'+tool('zoom','zoom','切换近景')+tool('resetLook','undo','还原造型')+'</div><span class="outName"></span></div><div class="sheet outfit"><div id="trays">'+trays()+'</div><div class="actions">'+btn('random',icon('dice')+'随机','pill')+primary('doneLook',current()?'保存造型':'去签工牌',current()?'ok':'next')+'</div></div></section>'
+ return '<section class="fitting"><div class="mirror">'+pic('fitting','','cover')+header(current()?'我的衣橱':'绒城人生 · 初见')+(!current()?'<div class="opening">点点我的脸，再帮我挑身衣服吧！</div>':'')+doll(editor.look,editor.near?'closeup':'')+'<div class="sideTools">'+tool('zoom','zoom','切换近景')+tool('resetLook','undo','还原造型')+'</div><span class="outName"></span></div><div class="sheet outfit"><div id="trays">'+trays()+'</div><div class="actions">'+btn('random',icon('dice')+'随机','pill')+primary('doneLook',current()?'保存造型':'去签工牌',current()?'ok':'next')+'</div></div></section>'
 }
 function sign(){
  return '<section class="fitting"><div class="mirror">'+pic('fitting','','cover')+header('新居民工牌')+doll(editor.look)+'</div><div class="sheet form">'+titleTag('半句礼物店　 / 　见习店员')+headTitle('「我九点上班。先帮我写个名字？」')+'<label class="input"><b>昵称</b><input autocomplete="off" aria-label="昵称" id="nickname" placeholder="口袋" value="'+esc(editor.name)+'"></label><div id="invalid" role="alert">1–8 个字，可用字母、数字和中点，留空叫「口袋」。</div><div class="voice">'+voices()+'</div>'+primary('sign','签名，拍入城照','photo')+'</div></section>'
 }
 function voices(){return Object.entries(C.trait).map(([v,t],i)=>btn('voice:'+v,'<b>'+t+'</b><span>'+(i?'窗台再放一盏灯，就可以请你来坐了。':'我没想买。就看看它有没有我的码。')+'</span>',editor.trait===v?'on':'','aria-pressed="'+(editor.trait===v)+'"')).join('')}
-const districts=[['绒安里',.431,.75,'穿过铜兔子门楼，到红礼盒下面打工。'],['梧桐街',.155,.646,'转角公寓与精品服装店 · 未来可在此试衣、街拍。'],['星光湾',.719,.26,'隔江相望的写字楼 · 未来的职业与住处。'],['花漾里',.79,.765,'毛线球下面的手作市集 · 未来能摆摊做娃衣。'],['月亮岸',.216,.436,'钟楼下的约会地点 · 节日与合影计划。'],['云朵岛',.17,.202,'风车、花园和白云 · 留给未来的假日。']]
-function mapView(){
- const r=current(),e=C.days[r.step],home=e.place==='home',place=home?'绒安里小屋':'半句礼物店'
- const mark=(id,name,k,yes)=>btn('go:'+id,icon(k,19)+name+(yes?'<em>今日</em>':''),'marker '+id+(yes?' today':''))
- return '<section class="map">'+status('door')+'<div class="lane"><div class="street">'+pic([2,4,5].includes(r.step)?'dusk':'lane')+doll(r.wear,'walker',240)+mark('home','小屋','home',home)+mark('shop','礼物店','gift',!home)+'</div>'+btn('city',icon('pin',17)+'全城','mapLink')+'</div><div class="sheet agenda">'+titleTag('第 '+save.album.length+' 周　 / 　'+(home?save.resident.name+'的小屋':place))+headTitle(e.title)+'<div class="steps">'+days.map((d,i)=>'<i class="'+(i<r.step?'done':i===r.step?'now':'')+'">'+(i<r.step?'✓':d)+'</i>').join('')+'</div>'+primary('go:'+e.place,r.draft?'接着今天的事':home?'回家看看':'去店里上班',home?'home':'gift')+homeNav()+'</div></section>'
-}
+const districts=[['绒安里',.431,.75,'从绒安里小屋向右走到礼物店打工，向左走可逛面包店、咖啡馆和花店。'],['梧桐街',.155,.646,'转角公寓与精品服装店 · 未来可在此试衣、街拍。'],['星光湾',.719,.26,'隔江相望的写字楼 · 未来的职业与住处。'],['花漾里',.79,.765,'毛线球下面的手作市集 · 未来能摆摊做娃衣。'],['月亮岸',.216,.436,'钟楼下的约会地点 · 节日与合影计划。'],['云朵岛',.17,.202,'风车、花园和白云 · 留给未来的假日。']]
 function cityView(){
  const [name,x,y,hint]=districts[zone],z=1.94
  const b=v=>Math.max(1-z,Math.min(0,.5-z*v))*100
@@ -886,7 +1106,7 @@ function receipt(){
 }
 function finale(){
  const h=progress(),a=save.album.at(-1),s=a.textSnapshot
- return '<section class="event end">'+header('周日 · 第一份工资','door')+scene({id:'final'},h,current())+'<div class="sheet playPanel">'+titleTag(s.wishMet?'心愿实现　·　'+s.face:'这一周的纪念　·　'+s.face)+headTitle(s.title)+'<p class="story">「'+s.say+'」</p><p class="sum">'+(h.inventory.includes('lamp')?'小夜灯亮了':h.inventory.includes('redcoat')?'已买下红外套':'钱已装进信封')+'　 · 　余额 '+h.wallet+' 枚</p>'+lineItems(h.journal[6],h.journal[5])+'<div class="minirow">'+btn('openCard:'+(save.album.length-1),'查看纪念卡','pill')+btn('replay','新的一周','pill')+'</div>'+homeNav()+'</div></section>'
+ return '<section class="event end">'+header('周日 · 第一份工资','door')+scene({id:'final'},h,current())+'<div class="sheet playPanel">'+titleTag(s.wishMet?'心愿实现　·　'+s.face:'这一周的纪念　·　'+s.face)+headTitle(s.title)+'<p class="story">「'+s.say+'」</p><p class="sum">'+(h.inventory.includes('lamp')?'小夜灯亮了':h.inventory.includes('redcoat')?'已买下红外套':'钱已装进信封')+'　 · 　余额 '+h.wallet+' 枚</p>'+lineItems(h.journal[6],h.journal[5])+'<div class="minirow">'+btn('openCard:'+(save.album.length-1),'查看纪念卡','pill')+btn('replay','新的一周','pill')+'</div>'+btn('stroll',icon('pin',18)+'去绒安里逛街','pill directWalk')+homeNav()+'</div></section>'
 }
 function logShell(title,body){return '<section class="log">'+header(title,'back',false)+'<div class="scroll section">'+body+'</div></section>'}
 function album(){
@@ -930,7 +1150,554 @@ function memoryStrip(j){
 }
 
 ;
-const rules=makeWeek(C), M=createModel(C,rules), store=persistence(M)
+/* Articulated sprite renderer. Blender projects each bone's pose into both camera frames. */
+const limit=(n,a,b)=>Math.max(a,Math.min(b,n)),mix=(x,y,a)=>x+(y-x)*a
+const stillMatrix=[1,0,0,1,0,0],TAU=2*Math.PI
+let actors=[],animationId=0,previousTime=0
+const gaze={x:0,y:0,until:0}
+function motionEnabled(){return !save.settings.reducedMotion&&!matchMedia('(prefers-reduced-motion: reduce)').matches}
+function liveKeys(l,turn){
+ const k=turn?'side-':'front-'
+ return [k+'head-'+l.fur,k+'earl-'+l.fur,k+'earr-'+l.fur,'shadow',
+  ...(turn?['side-footl','side-footr','side-arml-'+l.fur,'side-armr-'+l.fur]:['feet','paws-'+l.fur]),
+  ...[l.outfit,l.eye+'-'+l.iris,l.head!=='none'&&l.head,l.cheek==='rose'&&'rose'].filter(Boolean).map(n=>(turn?'side-':'')+n)]
+}
+async function loadPuppet(a,turn){
+ const keys=liveKeys(a.look,turn)
+ try{
+  const list=await Promise.all(keys.map(image))
+  if(!a.cv.isConnected||a.cv._version!==a.ticket)return
+  a[turn?'side':'front']=Object.fromEntries(keys.map((v,i)=>[v,list[i]]))
+  a.last=0
+ }catch{
+  // Static composition stays on screen if a pose layer is unavailable.
+  if(a.cv.isConnected&&a.cv._version===a.ticket&&a.walk)toast('走路图层暂未载入，可继续逛街，重新进街可重试。')
+ }
+}
+function attachPuppet(cv,look,ticket){
+ if(!cv.closest('.mirror,.tenant,.behind,.portrait,.walking,.mannequin,.pair,.mini'))return
+ actors=actors.filter(a=>a.cv!==cv&&a.cv.isConnected)
+ const a={cv,look,ticket,walk:!!cv.closest('.walking'),ready:performance.now(),last:0,gx:0,gy:0,expression:'idle',until:0,turn:0}
+ actors.push(a)
+ loadPuppet(a,false)
+ if(a.walk)loadPuppet(a,true)
+ if(cv.closest('.mini,.tenant,.behind,.portrait,.mannequin'))react(a,screen==='complete'?'laugh':screen==='receipt'&&current()?.receipt?.score===0?'sad':'talk',1500)
+ if(cv.closest('.mirror')&&ticket>1)react(a,'smile',720)
+}
+function react(a,kind,ms=1200){
+ a.expression=kind;a.from=performance.now();a.until=a.from+ms;a.last=0
+}
+function emote(kind,ms=1200){for(const a of actors)react(a,kind,ms)}
+function paintPose(a,now,dt,motion){
+ const c=a.cv,walking=a.walk&&avenue?.moving
+ if(!a.front||a.ticket!==c._version)return
+ const active=a.walk&&avenue?avenue:null
+ const side=!!(a.side&&active&&active.strength>.07)
+ if(!motion&&a.last&&a.lastMode===side&&a.lastExpression===(a.until>now?a.expression:'idle')&&!walking)return
+ const expr=a.until>now?a.expression:'idle'
+ if(now-a.last<(walking?15:expr!=='idle'?30:46))return
+ const elapsed=now-a.last
+ a.last=now;a.lastMode=side;a.lastExpression=expr
+ const g=c.getContext('2d'),v=side?poses.turn:poses.face,imgs=side?a.side:a.front
+ const l=a.look,pre=side?'side-':'front-',wear=side?'side-':'',ts=motion?now*.001:0
+ const strength=active&&motion?active.strength:0,phase=(active?.cycle||0)*24
+ const frame=Math.floor(phase)%24,next=(frame+1)%24,fract=phase%1
+ function bone(joint){
+  if(!strength)return
+  const x=v.frames[frame][joint],y=v.frames[next][joint]
+  g.transform(...x.map((n,i)=>mix(stillMatrix[i],mix(n,y[i],fract),strength)))
+ }
+ function layer(key){
+  if(!imgs[key])return
+  g.drawImage(imgs[key],...manifest[key].crop)
+ }
+ function split(key,j){
+  if(side){layer('side-'+(key==='feet'?'foot'+j:'arm'+j+'-'+l.fur));return}
+  g.save();g.beginPath();g.rect(j==='l'?0:540,0,540,1080);g.clip();layer(key);g.restore()
+ }
+ function pivot(p,theta){g.translate(...p);g.rotate(theta);g.translate(-p[0],-p[1])}
+ const gx=now<gaze.until?gaze.x:Math.sin(Math.floor(ts/2.33)*17)*.56
+ const gy=now<gaze.until?gaze.y:Math.sin(ts*1.95)*.23
+ const follow=motion?Math.min(1,(elapsed||40)*.009):1
+ a.gx=mix(a.gx,side?.42:gx,follow);a.gy=mix(a.gy,gy,follow)
+ const pop=motion&&expr!=='idle'?Math.sin(Math.PI*limit((now-a.from)/440,0,1)):0
+ const breathe=(motion?Math.sin(ts*3.3)*5:0)*(1-strength)
+ const jump=expr==='laugh'?70*pop:0
+ const tilt=(motion?Math.sin(ts*2.45)*.014+a.gx*.026:0)+(expr==='wink'?.105:expr==='sad'?-.078:expr==='surprise'?-.042:0)*Math.min(1,(a.until-now)/220)
+ g.setTransform(c.width/1080,0,0,c.height/1080,0,0);g.clearRect(0,0,1080,1080);g.save()
+ if(side&&active.dir<0){g.translate(1080,0);g.scale(-1,1)}
+ if(!c.hasAttribute('data-shop'))layer('shadow')
+ g.translate(0,-jump)
+ for(const j of ['r','l']){
+  g.save();bone('foot'+j.toUpperCase());split('feet',j);g.restore()
+ }
+ g.translate(0,-breathe*.44)
+ function arm(j){
+  const key='arm'+j.toUpperCase(),sign=j==='l'?-1:1
+  g.save();bone(key)
+  const wave=(expr==='laugh'||expr==='wink')&&j==='l'?1.22+.21*Math.sin(15*ts):0
+  pivot(v.joints[key],wave-sign*(.054*Math.sin(ts*3.3)+.18*pop));split('paws-'+l.fur,j);g.restore()
+ }
+ if(side)arm('r')
+ g.save();bone('chest');pivot(v.joints.chest,.008*Math.sin(3.3*ts));layer(wear+l.outfit);g.restore()
+ arm('l');if(!side)arm('r')
+ g.translate(0,-breathe*.56)
+ function ear(j){
+  const key='ear'+j.toUpperCase(),s=j==='l'?-1:1
+  g.save();bone(key);pivot(v.joints.head,tilt)
+  pivot(v.joints[key],-s*(.032*Math.sin(ts*3.3-.7)+pop*.27+(expr==='surprise'?.32:0)))
+  layer(pre+'ear'+j+'-'+l.fur);g.restore()
+ }
+ ear('r');if(!side)ear('l')
+ g.save();bone('head');pivot(v.joints.head,tilt)
+ layer(pre+'head-'+l.fur)
+ if(l.cheek==='rose')layer(wear+'rose')
+ const blinkTime=ts%4.79
+ const closure=motion?Math.max(0,1-Math.abs(blinkTime-1.86)/.155,1-Math.abs(blinkTime-4.12)/.134):0
+ const eyeKey=wear+l.eye+'-'+l.iris
+ const cut=(v.eyes[0][0]+v.eyes[1][0])/2
+ for(let i=0;i<2;i++){
+  const [x,y]=v.eyes[i],sign=i?1:-1
+  const shut=expr==='wink'&&!i||expr==='laugh'?1:expr==='sad'?.45:closure
+  g.save()
+  g.beginPath();g.rect(i?cut:0,178,i?1080-cut:cut,330);g.clip()
+  g.translate(x+9*a.gx,y+7*a.gy)
+  if(shut>.78){
+   const r=side&&i?24:43
+   g.strokeStyle='#452231';g.lineCap='round';g.lineWidth=10;g.beginPath();g.moveTo(-r,5)
+   g.quadraticCurveTo(0,expr==='idle'?36:-40,r,4);g.stroke()
+   g.lineWidth=5;g.beginPath();g.moveTo(sign*r*.88,1);g.lineTo(sign*r*1.2,-8);g.stroke()
+  }else{
+   const big=expr==='surprise'?1.085:1
+   g.scale(big,big*(1-shut));g.translate(-x,-y);layer(eyeKey)
+  }
+  g.restore()
+ }
+ const [nx,ny]=v.nose
+ g.save();g.translate(nx,ny+9);g.rotate(-.058);g.scale(side?.8:1,1)
+ const line=(x,y,x1,y1,x2,y2)=>{g.beginPath();g.moveTo(x,y);g.quadraticCurveTo(x1,y1,x2,y2);g.stroke()}
+ g.lineWidth=6.8;g.strokeStyle='#642d30';g.lineCap='round'
+ const talking=expr==='talk'?8+19*(.5+.5*Math.sin(ts*19)):expr==='laugh'?27:expr==='wink'||expr==='smile'?18:0
+ if(expr==='surprise'){
+  g.fillStyle='#823942';g.beginPath();g.ellipse(0,24,13,16,0,0,TAU);g.fill();g.stroke()
+ }else if(expr==='sad'){
+  line(-24,24,0,3,24,24)
+ }else{
+  line(0,0,0,7,0,12)
+  if(talking){
+   const w=24+talking*.25
+   g.beginPath();g.moveTo(-w,13);g.quadraticCurveTo(0,17,w,13);g.bezierCurveTo(w*.66,15+talking*1.65,-w*.66,15+talking*1.65,-w,13)
+   g.fillStyle='#81323c';g.fill();g.stroke();g.clip()
+   g.fillStyle='#fa8e94';g.beginPath();g.ellipse(0,16+talking*1.24,18,11,0,0,TAU);g.fill()
+  }else{
+   line(0,12,-16,32,-31,16);line(0,12,16,32,31,16)
+  }
+ }
+ g.restore()
+ if(l.head!=='none')layer(wear+l.head)
+ g.restore()
+ if(side)ear('l')
+ g.restore()
+ if(c.dataset.ready!=='yes'){c.dataset.ready='yes';c.parentNode.querySelector('.broken')?.remove()}
+ c.dataset.pose=side?'turn':'front';c.dataset.expression=expr
+}
+function animate(now){
+ const dt=Math.min(.055,(now-previousTime)/1000||.016)
+ previousTime=now
+ const motion=motionEnabled()
+ if(avenue)moveStreet(now,dt,motion)
+ if(coffee?.running)brewFrame(now)
+ for(const actor of actors)paintPose(actor,now,dt,motion)
+ if(actors.length||avenue||coffee?.running)animationId=requestAnimationFrame(animate)
+ else animationId=0
+}
+function playMotion(){
+ if(!animationId){previousTime=performance.now();animationId=requestAnimationFrame(animate)}
+}
+function stopMotion(){
+ cancelAnimationFrame(animationId);actors=[];animationId=0;avenue=null
+}
+function watchPointer(e){
+ const box=root.getBoundingClientRect()
+ gaze.x=limit((e.clientX-box.left)/box.width*2-1,-1,1)
+ gaze.y=limit((e.clientY-box.top)/box.height*2.35-.79,-1,1)
+ gaze.until=performance.now()+1550
+}
+root.addEventListener('pointermove',watchPointer)
+root.addEventListener('pointerdown',watchPointer)
+let faceIndex=0
+root.addEventListener('click',e=>{
+ const cv=e.target.closest('.mirror canvas,.behind canvas,.tenant canvas,.portrait canvas,.mannequin canvas,.walking canvas')
+ if(!cv)return
+ const a=actors.find(b=>b.cv===cv)
+ if(a){if(a.walk)chatOnStreet(true);react(a,['wink','surprise','laugh','talk','sad','smile'][faceIndex++%6],1450);effect()}
+})
+
+
+;
+/* Horizontal street. Integers for the ledger, metres in the street, normalized camera height for depth. */
+Object.assign(icons,{
+ cup:'M3 10h14v4a7 7 0 0 1-14 0ZM17 11h2a3 3 0 0 1 0 6h-2M3 22h17M7 7Q5 5 7 3M12 7Q10 5 12 2',
+ bread:'M2 16Q0 6 12 5Q24 6 22 16L20 20Q12 12 4 20ZM6 8l2 8m10-8-2 8M12 5v8',
+ flower:'M9 6a3 3 0 1 1 6 0c4-3 8 2 4 5q5 5-2 6c1 6-6 6-6 1-3 5-9 1-6-3q-6-2-1-6c-2-4 3-6 5-3ZM15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z',
+ leaf:'M5 18Q-1 4 21 3Q22 23 5 18ZM3 21l12-12',
+ rosebud:'M12 22V12M9 5Q12 0 15 5M4 4q8 1 10 8Q21 10 20 4Q6 6 10 13Q5 14 4 4M12 20l6-4',
+ sun:'M18 12a6 6 0 1 1-12 0 6 6 0 0 1 12 0ZM12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2',
+ moon:'M20 16A10 10 0 0 1 8 3A10 10 0 1 0 20 16Z',
+ loaf:'M4 11C-3 2 14 0 20 6Q24 9 20 12v9H4V11ZM15 21v-9Q19 8 14 4',
+ donut:'M22 12A10 10 0 1 1 2 12a10 10 0 0 1 20 0ZM15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM6 8l1 1m10-2 1 1M8 17l-1 1m10-1 1 1',
+ lemon:'M15 4Q19-1 21 4l-1 3q2 13-13 13c-5 3-7-2-4-5Q3 5 15 4ZM7 15l2 1m1-4 1 1',
+ token:'M22 12A10 10 0 1 1 2 12a10 10 0 0 1 20 0ZM9 9h.4m5.2 0h.4m-6 6h.4m5.2 0h.4',
+ bag:'M4 8h16l1 13H3ZM8 10V7a4 4 0 1 1 8 0v3',
+ left:'M18 12H5m6-6-6 6 6 6',right:'M6 12h13m-6-6 6 6-6 6'
+})
+const stopBy=k=>town.places.find(p=>p.id===k)
+const local=()=>town.data(save)
+const currentOrder=()=>town.order(save)
+const tokens=()=>'<span class="tokens">'+icon('token',20)+'<b>'+local().buttons+'</b> 纽扣</span>'
+let avenue=null,coffee=null,storeId='home',tryOn='sky',notice=null,travel
+function resetTravel(){travel={x:0,y:.775,dir:1,cycle:0,evening:null,ever:false,counts:{}}}
+resetTravel()
+const town=streetModel(C),places=town.places
+const darkOutside=()=>travel.evening??[2,4,5,7].includes(current().step)
+const nearest=()=>places.reduce((p,q)=>Math.abs(travel.x-q.x)<Math.abs(travel.x-p.x)?q:p)
+const currentPlace=()=>current().phase==='map'?C.days[current().step].place:null
+function destination(k){
+ const task=currentOrder()
+ if(task.to===k&&town.canSend(save))return '送达'
+ if(currentPlace()===k)return '今日'
+ return ''
+}
+function streetView(){
+ const r=current(),e=C.days[r.step],night=darkOutside(),free=screen==='walk',h=local()
+ const signs={home:'小屋',shop:'礼物店',flowers:'花店',bread:'面包店',coffee:'咖啡馆',atelier:'裁缝铺',tea:'茶室'}
+ const markers=places.map(p=>{
+  const tag=destination(p.id)
+  return btn('travel:'+p.id,icon(p.icon,17)+signs[p.id]+(tag?'<em>'+tag+'</em>':''),'signpost '+(tag?'featured':''),'style="left:'+((.5+p.x/30)*100)+'%"')
+ }).join('')
+ const bar=free?'<div class="freeHeading"><b>绒安里 · 自由漫步</b>'+tokens()+'</div>':titleTag('第 '+save.album.length+' 周　·　'+(e.place==='shop'?'半句礼物店':esc(save.resident.name)+'的小屋'))
+ const line=free?btn('guide',icon('bag')+'我的委托　'+h.bag.length+'/2','pill'):primary('go:'+e.place,r.draft?'接着今天的事':e.place==='home'?'回家':'去上班',e.place==='home'?'home':'gift')
+ return '<section class="map explore">'+status(free?'back':'door')+'<div class="promenade">'+
+ '<div class="ribbonWorld">'+pic(night?'evening':'daylight','绒安里步行街','backdrop')+markers+doll(r.wear,'walking',460)+pic('rail','','rail')+'<div class="waypoint"></div></div>'+
+ '<div class="streetNav">'+btn('city',icon('pin',17)+'全城','streetTool')+btn('guide',icon('bag',18)+'逛街 · 委托'+(h.bag.length?' '+h.bag.length+'/2':''),'streetTool errands')+tool('daylight',night?'sun':'moon',night?'切到白天':'切到黄昏')+'</div>'+
+ '<div class="chatter" role="status" hidden></div><div class="tips '+(travel.ever?'quiet':'')+'">'+(travel.ever?'':'点地面走路，点店名进店')+'</div>'+
+ '<div class="walkBar">'+tool('step:left','left','往左走，长按连续走')+btn('nearby','','enterNear')+tool('step:right','right','往右走，长按连续走')+'</div></div>'+
+ '<div class="sheet todayPanel">'+bar+'<div class="todayLine"><div>'+headTitle(free?currentOrder().who+'的委托':e.title)+(free?'<small>已送达 '+h.sent+' 单　·　咖啡 '+h.cups+' 杯</small>':'<div class="weekTicks">'+days.map((v,i)=>'<i class="'+(i===r.step?'current':i<r.step?'past':'')+'">'+(i<r.step?'✓':v)+'</i>').join('')+'</div>')+'</div>'+line+'</div>'+homeNav()+'</div></section>'
+}
+function setupStreet(){
+ const area=$('.promenade')
+ avenue={area,world:$('.ribbonWorld'),rabbit:$('.walking'),target:null,pointer:null,key:null,moving:false,
+  strength:0,cycle:travel.cycle,dir:travel.dir,x:travel.x,cam:travel.x,button:$('.enterNear'),indicator:$('.waypoint'),near:null}
+ const a=avenue
+ a.labels=all('.signpost')
+ a.balloon=$('.chatter');a.spot=nearest().id
+ function tapCoord(e){
+  const rect=a.world.getBoundingClientRect()
+  return {x:limit(((e.clientX-rect.left)/rect.width-.5)*30,-12.28,12.28),y:limit((e.clientY-rect.top)/a.height-700/1231,.688,.818)}
+ }
+ area.addEventListener('pointerdown',e=>{
+  if(e.button!==0||e.target.closest('.streetNav,.signpost,.walking,.enterNear')||a.pointer)return
+  const step=e.target.closest('[data-act^="step:"]')
+  const start=tapCoord(e)
+  a.pointer={id:e.pointerId,when:performance.now(),step:step?step.dataset.act.split(':')[1]:null,x:e.clientX,y:e.clientY}
+  if(!step){
+   area.setPointerCapture(e.pointerId)
+   const rawY=(e.clientY-a.world.getBoundingClientRect().top)/a.height-700/1231
+   const hit=places.find(p=>Math.abs(p.x-start.x)<1.55)
+   if(rawY>.32&&rawY<.62&&hit)walkTo(hit.id)
+   else setDestination(start)
+  }else{step.setPointerCapture(e.pointerId);a.target=null}
+  e.preventDefault()
+ })
+ area.addEventListener('pointermove',e=>{
+  if(e.pointerId!==a.pointer?.id||a.pointer.step)return
+  a.pointer.x=e.clientX;a.pointer.y=e.clientY
+  if(a.pointer.held||Math.abs(e.movementX)+Math.abs(e.movementY)>1)setDestination(tapCoord(e))
+ })
+ function up(e){
+  const h=a.pointer
+  if(h?.id!==e.pointerId)return
+  a.pointer=null
+  if(e.type!=='pointerup'||h.held)a.target=null
+  if(h.held&&h.step){a.blockTap=performance.now()+350}
+ }
+ for(const k of ['pointerup','pointercancel','lostpointercapture'])area.addEventListener(k,up)
+ positionStreet(a)
+}
+function positionStreet(a){
+ const w=a.area.clientWidth,h=a.area.clientHeight
+ const vh=Math.max(h*.582,Math.min(312,h*.80)),worldW=vh*3840/1231,scale=worldW/30
+ const worldH=vh*2291/1231,top=.762*h-(.775+700/1231)*vh
+ const range=Math.max(0,(worldW-w)/2)
+ const offset=(w-worldW)/2-limit(a.cam*scale,-range,range)
+ a.world.style.width=worldW+'px';a.world.style.height=worldH+'px'
+ a.world.style.setProperty('--label-y', (Math.max(123,h*.347)-top)+'px')
+ a.world.style.transform='translate3d('+offset+'px,'+top+'px,0)'
+ if(a.width!==w||a.oldHeight!==h)a.half=a.labels.map(el=>el.offsetWidth/2+6)
+ a.labels.forEach((el,i)=>{
+  const center=offset+(places[i].x+15)*scale
+  const pad=a.half[i],visible=center>=-12&&center<=w+12
+  el.style.visibility=visible?'visible':'hidden'
+  el.style.transform='translateX('+(limit(center,pad,w-pad)-center)+'px)'
+ })
+ const size=limit(h*(.237+(travel.y-.688)*.46),85,w*.51)
+ a.rabbit.style.width=size+'px'
+ a.rabbit.style.transform='translate3d('+((travel.x+15)*scale-size/2)+'px,'+((travel.y+700/1231)*vh-size*.962)+'px,0)'
+ const p=nearest()
+ if(a.near!==p.id){
+  a.near=p.id
+  a.button.innerHTML=icon(p.icon,18)+(p.id==='home'?'进小屋':'去'+p.title)
+  a.button.dataset.nearest=p.id
+ }
+ a.scale=scale;a.height=vh;a.size=size;a.top=top;a.center=offset+(travel.x+15)*scale
+}
+const streetLines={
+  home:['我的钥匙呢？哦，挂在耳朵上。','在家门口多晒两分钟太阳吧。','今晚的日记，由你来起个头？'],
+  flowers:['卖花的说，我耳朵很适合夹一朵。','别打喷嚏……阿嚏！','今天的雏菊像一盘煎蛋。'],
+  coffee:['我的耳朵，今天只负责闻咖啡。','桂花要趁热撒，香气才跑得远。','牛奶给客人，奶泡给我。'],
+  bread:['我闻到了黄油。两条街外就闻到了。','谁把月亮烤成了牛角包？','刚出炉的吐司，枕一下不行吗？'],
+  shop:['上班前最后三步，能不能走慢些？','半句说我系的蝴蝶结像馄饨。','今天要把好心情也包进去。'],
+  atelier:['那条裙子，能试到明天吗？','裁缝师傅问我耳朵要不要也镶个边。','走两步，让裙摆也吹吹风。'],
+  tea:['只喝一口。嗯……再一口。','茶杯里的花开了。','我有一耳朵的八卦，坐下聊聊？']
+}
+function chatOnStreet(manual=false){
+ const a=avenue
+ if(!a||a.moving||a.target)return
+ const h=local(),id=nearest().id,opts=streetLines[id]
+ const i=travel.counts[id]||0
+ let text=opts[i%opts.length]
+ if(!manual){
+  if(town.canSend(save)&&currentOrder().to===id)text=currentOrder().who+'在等我，进去送货吧！'
+  else if(id==='atelier'&&h.wardrobe.length<2)text=h.buttons>=4&&!h.wardrobe.includes('sky')?'够换那件雏菊裙了！':'做咖啡、送东西，都能赚纽扣。'
+ }
+ travel.counts[id]=i+1
+ a.balloon.hidden=false
+ a.balloon.textContent=text
+ a.balloon.style.bottom=Math.max(0,a.area.clientHeight-(a.top+(.5686+travel.y)*a.height-a.size*.954))+'px'
+ a.balloon.style.left=limit(a.center,a.balloon.offsetWidth/2+4,a.area.clientWidth-a.balloon.offsetWidth/2-4)+'px'
+ a.endChat=performance.now()+2500
+ $('.tips').classList.add('quiet')
+ if(!manual)emote('talk',1550)
+}
+function setDestination(point){
+ const a=avenue;if(!a)return
+ travel.ever=true
+ a.target=point
+ a.indicator.style.left=(50+point.x/30*100)+'%'
+ a.indicator.style.top=(point.y*1231+700)/2291*100+'%'
+ a.indicator.classList.add('show')
+ const tips=$('.tips')
+ tips.textContent=point.shop?'走去'+stopBy(point.shop).title+'…':''
+ tips.classList.toggle('quiet',!point.shop)
+}
+function walkTo(k){
+ const p=stopBy(k)
+ if(p)setDestination({x:p.x,y:.72,shop:k})
+}
+function takeStep(dir){
+ const path=dir===1?places:[...places].reverse()
+ const p=path.find(p=>(p.x-travel.x)*dir>.3)
+ if(p)setDestination({x:p.x,y:.771})
+ else emote('surprise')
+}
+function moveStreet(now,dt,motion){
+ const a=avenue;if(!a)return
+ if(!a.area.clientHeight||busy)return
+ const h=a.pointer
+ if(h&&now-h.when>210)h.held=true
+ let dir=a.key||0
+ if(h?.held){
+  const rc=a.area.getBoundingClientRect()
+  dir=h.step?(h.step==='left'?-1:1):limit((h.x-rc.left-rc.width/2)/(.29*rc.width),-1,1)
+  if(Math.abs(dir)<.22)dir=0
+ }
+ if(dir){a.indicator.classList.remove('show');a.target={x:dir>0?12.34:-12.34,y:travel.y};$('.tips').classList.add('quiet');travel.ever=true}
+ let dx=0,dy=0,arrive=false
+ const goal=a.target
+ if(goal){
+  const rx=goal.x-travel.x,ry=(goal.y-travel.y)*a.height/a.scale
+  const distance=Math.hypot(rx,ry)
+  const speed=motion?Math.min(4.48,1.04+distance*5.5):9
+  const ratio=(!motion&&!(dir||h))?1:Math.min(1,dt*speed/Math.max(.001,distance))
+  dx=rx*ratio;dy=ry*ratio
+  travel.x+=dx;travel.y+=dy*a.scale/a.height
+  if(Math.abs(dx)>.001)a.dir=travel.dir=Math.sign(dx)
+  const moved=Math.hypot(dx,dy)*a.scale
+  a.cycle=travel.cycle=(a.cycle+moved/(a.size*poses.turn.step*2/1080))%1
+  if(ratio>=1||distance<=.003){
+   arrive=true;a.target=null;a.indicator.classList.remove('show')
+   $('.tips').classList.add('quiet')
+  }
+ }else if(a.indicator.classList.contains('show')){a.indicator.classList.remove('show');$('.tips').classList.add('quiet')}
+ a.moving=Math.abs(dx)+Math.abs(dy)>.0001
+ const str=a.moving?1:0
+ a.strength=motion?mix(a.strength,str,Math.min(1,dt*(a.moving?20:17))):str
+ a.cam=motion?mix(a.cam,travel.x,Math.min(1,dt*11)):travel.x
+ if(!a.moving&&a.strength<.01)a.strength=0
+ if(a.moving||a.strength||a.width!==a.area.clientWidth||Math.abs(a.cam-travel.x)>.002||a.oldHeight!==a.area.clientHeight||arrive){
+  positionStreet(a)
+  a.width=a.area.clientWidth;a.oldHeight=a.area.clientHeight
+ }
+ if(a.moving||now>a.endChat)a.balloon.hidden=true
+ if(!a.moving&&!a.target&&a.strength<.1&&a.spot!==a.near){
+  a.spot=a.near
+  chatOnStreet()
+ }
+ if(arrive&&goal.shop&&!busy){
+  a.pointer=null
+  handle((goal.story?'go:':'arrive:')+goal.shop)
+ }
+}
+window.addEventListener('keydown',e=>{
+ if(!avenue||e.ctrlKey||e.metaKey||e.altKey)return
+ const key=e.key.toLowerCase()
+ if(['arrowleft','arrowright','a','d'].includes(key)){
+  e.preventDefault();avenue.key=key==='arrowleft'||key==='a'?-1:1
+ }else if((key==='e'||key==='enter'&&!e.target.closest('button'))&&!e.repeat)handle('nearby')
+})
+window.addEventListener('keyup',e=>{
+ if(avenue&&['arrowleft','arrowright','a','d'].includes(e.key.toLowerCase())){avenue.key=0;avenue.target=null}
+})
+window.addEventListener('blur',()=>{if(avenue){avenue.key=0;avenue.pointer=null;avenue.target=null}})
+function product(k){
+ const [,name,,ico]=town.goods[k]
+ return '<span class="merch '+k+'">'+icon(ico,28)+'</span><span>'+name+'</span>'
+}
+function bagView(){
+ const h=local()
+ return '<div class="parcel">'+[0,1].map(i=>h.bag[i]?btn('bag:'+h.bag[i],product(h.bag[i])+icon('close',14),'parcelItem','aria-label="放回'+town.goods[h.bag[i]][1]+'"'):'<div>'+icon('bag',17)+'空位</div>').join('')+'</div>'
+}
+function challenge(){
+ const o=currentOrder()
+ return '<div class="brief"><div class="asker">'+pic(o.portrait,o.who)+'<div><b>'+o.who+' · 送到'+stopBy(o.to).title+'</b><p>'+o.text+'</p></div></div>'+bagView()+'<small>需 '+o.want.length+' 件　·　点背包物品可放回　·　报酬 '+(o.want.length===1?2:4)+' 枚纽扣</small></div>'
+}
+function guideView(){
+ const s=local(),o=currentOrder()
+ return '<section class="log guide">'+header('绒安里 · 逛街手册','back',false)+'<div class="scroll section"><div class="storyTop">'+titleTag('第 '+(s.sent+1)+' 单　/　邻里委托')+tokens()+'</div>'+challenge()+
+ '<p class="smallhint">到店免费取货，读线索配齐再送去。每完成六单，另得 3 枚纽扣。也可以去咖啡馆打工。</p>'+
+ '<div class="passport">'+town.letters.map((it,i)=>'<i class="'+(i<s.sent%6?'done':i===s.sent%6?'hot':'')+'">'+(i<s.sent%6?'✓':i+1)+'</i>').join('')+'</div>'+
+ headTitle('想去哪家逛逛？')+'<div class="destinations">'+places.map(p=>btn('route:'+p.id,icon(p.icon)+'<span><b>'+p.title+(p.id===o.to?' · 收件处':'')+'</b><small>'+p.hint+'</small></span>'+icon('next',18),p.id===o.to?'deliverHere':'')).join('')+'</div>'+
+ '<p class="fine">点路面走路，按住左右箭头连续走，点店名自动走到店门。电脑也可以用 A、D 和 E。逛街不扣精力，不会让游戏过天。</p></div></section>'
+}
+function shopTitle(place){
+ return '<div class="venue"><div style="background-image:url(&quot;'+assets[darkOutside()?'evening':'daylight']+'&quot;);background-position:'+(50+place.x*4)+'% 61%"></div>'+tokens()+'</div>'
+}
+function boutique(){
+ const h=local(),l={...current().wear,outfit:tryOn},[name,price]=town.fabrics[tryOn],has=h.wardrobe.includes(tryOn)
+ return '<div class="tryRoom">'+pic('fitting','','cover')+doll(l,'mannequin',600)+'</div><div class="minirow suits">'+Object.entries(town.fabrics).map(([k,[t,n]])=>btn('try:'+k,pic(k,t)+'<span>'+t+'<small>'+(h.wardrobe.includes(k)?'已拥有':n+' 枚纽扣')+'</small></span>',tryOn===k?'on':'')).join('')+'</div>'+
+ primary('tailor:'+tryOn,has?'穿上'+name:h.buttons>=price?'兑换并穿上 · '+price+' 枚纽扣':'还差 '+(price-h.buttons)+' 枚纽扣','dress',!has&&h.buttons<price)+
+ '<p class="smallhint">只花街区纽扣，换到的裙子下周也能穿。</p>'
+}
+function storefrontView(){
+ const p=stopBy(storeId),o=currentOrder(),isHome=p.id==='home'
+ let shop=''
+ if(p.id==='atelier')shop=boutique()
+ else if(p.id==='coffee')shop='<div class="brewAd">'+icon('cup',32)+'<div>'+headTitle('今天做杯什么？')+'<p>调配饮品，停在金色区。做对得 1 枚，完美得 3 枚，连中三杯起每杯 4 枚。</p></div></div>'+primary('barista','系上围裙，接一单','cup')
+ else if(isHome||p.id==='shop'){
+  const here=p.id===currentPlace()
+  shop='<div class="asker">'+(isHome?doll(current().wear,'mini',280):pic('boss','半句'))+'<p>'+(here?'今天的故事就在这里。':isHome?'进来歇歇，出门前可以去衣橱换身新衣。':'半句把收银台擦得发亮。「今天让你自由活动，别把自己也打包了。」')+'</p></div>'+(here?primary('go:'+p.id,C.days[current().step].title,isHome?'home':'gift'):'')+(isHome?homeNav():'')
+ }else shop='<div class="supply">'+Object.entries(town.goods).filter(([,v])=>v[0]===p.id).map(([k,v])=>{
+  const on=local().bag.includes(k)
+  return btn('bag:'+k,product(k)+'<small>'+v[2]+'</small><b>'+(on?'✓ 已装入':'取一份')+'</b>',on?'on':'')
+ }).join('')+'</div>'
+ const deliver=p.id===o.to?primary('deliver','交给'+o.who,'gift',!local().bag.length):''
+ return '<section class="log shopfront">'+header(p.title,'back',false)+'<div class="scroll section">'+shopTitle(p)+(notice?'<div class="shopNote">'+notice+'</div>':'')+shop+'<div class="dispatch">'+titleTag('邻里委托　·　'+(local().sent+1)) +challenge()+deliver+'</div></div><div class="foot actions">'+btn('guide',icon('book')+'逛街手册','pill')+primary('back','回到街上','pin')+'</div></section>'
+}
+
+
+function baristaView(){
+ const f=coffee,h=local(),z=town.zone(save),[name,,,who,hint]=town.drink(save)
+ const choice=(list,mode)=>'<div class="choices3">'+list.map(k=>btn('blend:'+mode+':'+k,town.ingredients[k]+(f[mode]===k?' ✓':''),f[mode]===k?'on':'',f.running?'disabled':'')).join('')+'</div>'
+ if(f.result)return '<section class="log barista">'+header('弄堂咖啡','back',false)+'<div class="scroll section">'+tokens()+'<article class="thanks">'+pic(f.result.who,'顾客')+headTitle(f.result.title)+'<p>'+f.result.text+'</p><b>'+f.result.amount+'</b><p>连续完美 '+h.streak+' 杯　·　最佳 '+h.best+' 杯</p>'+primary('barista',f.result.again?'重新调这杯':'下一位客人','cup')+btn('back','先下班','pill wide')+'</article></div></section>'
+ return '<section class="log barista">'+header('弄堂咖啡','back',false)+'<div class="scroll section"><div class="storyTop">'+titleTag('第 '+(h.cups+1)+' 杯　 /　 连中 '+h.streak)+tokens()+'</div><div class="asker">'+pic(who,'客人')+'<div>'+headTitle(name)+'<p>'+hint+'</p></div></div>'+
+ '<div class="cupScene"><div class="cupDecor"><div class="pourSpout"></div><div class="mug"><div class="milkFill"></div><i>✿</i></div></div><p>'+(f.running?'看准金色区，点下停手':'配好饮品，再把握倒入的时机')+'</p></div>'+
+ '<div class="meter"><div class="ideal" style="left:'+((z.center-z.radius)*100)+'%;width:'+z.radius*200+'%"></div><i></i></div>'+
+ '<h3>① 选基底</h3>'+choice(['milk','ice','oat'],'base')+'<h3>② 加风味</h3>'+choice(['fruit','cocoa','gold'],'flavor')+'<p class="fine">配方不对可以重做。刻度来回移动，想好再停。</p></div><div class="foot">'+primary(f.running?'stopPour':'pour',f.running?'停手！':'开始倒入',f.running?'ok':'cup',!f.base||!f.flavor)+'</div></section>'
+}
+function brewFrame(t){
+ const bar=$('.meter i')
+ if(!bar)return
+ const z=town.zone(save)
+ const u=(t-coffee.start)*.001*z.speed
+ coffee.fill=1-Math.abs((u%2)-1)
+ bar.style.left=(coffee.fill*100)+'%'
+ $('.milkFill').style.height=Math.round(coffee.fill*100)+'%'
+}
+async function townAction(act,k,v){
+ const h=local()
+ switch(act){
+  case 'stroll':push('walk');break
+  case 'guide':push('guide');break
+  case 'daylight':travel.evening=!darkOutside();render();break
+  case 'travel':walkTo(k);break
+  case 'route':
+   while(stack.length&&screen!=='map'&&screen!=='walk')screen=stack.pop()[0]
+   if(screen!=='map'&&screen!=='walk')screen='walk'
+   render();walkTo(k);break
+  case 'nearby':walkTo(nearest().id);break
+  case 'step':if(avenue&&!(avenue.blockTap>performance.now()))takeStep(k==='right'?1:-1);break
+  case 'arrive':
+   storeId=k;notice=null
+   if(k==='atelier')tryOn=town.fabrics[current().wear.outfit]?current().wear.outfit:'sky'
+   push('shopfront');break
+  case 'try':tryOn=k;notice=null;render($('.scroll').scrollTop);break
+  case 'tailor':
+   await change('tailor',{item:k});notice='「'+town.fabrics[k][0]+'」已经穿好，回到街上看看吧。';render();effect(true);break
+  case 'bag':{
+   if(h.bag.length===2&&!h.bag.includes(k)){toast('背包只有两格。先点一件物品放回。');break}
+   notice=null
+   const y=$('.scroll').scrollTop
+   await change('bag',{item:k})
+   render(y);effect()
+   toast((h.bag.includes(k)?'已放回':'已装入')+' · '+town.goods[k][1]+(town.canSend(save)?'，可以送货了！':''),1400)
+   break
+  }
+  case 'deliver':{
+   const task=currentOrder()
+   if(!town.canSend(save)){
+    const n=h.bag.filter(x=>task.want.includes(x)).length
+    toast(n===task.want.length?'有一件多余的东西，点背包放回。':n?'有一件挑对了，再看看另一件。':'我想要的和这个不太一样，再看看线索吧。');break
+   }
+   await change('deliver',{number:h.sent,shop:storeId})
+   notice=task.who+'「'+task.reply+'」<br>送达成功 · +'+(local().buttons-h.buttons)+' 枚纽扣'+(local().sent%6===0?'（含集满六单奖励）':'')
+   render();effect(true);break
+  }
+  case 'barista':
+   coffee={base:null,flavor:null,number:h.cups,running:false,result:null,fill:0}
+   if(screen==='coffee')render();else push('coffee')
+   break
+  case 'blend':
+   if(!coffee.running&&['base','flavor'].includes(k)&&Object.hasOwn(town.ingredients,v)){
+    const y=$('.scroll').scrollTop;coffee[k]=v;render(y)
+   }
+   break
+  case 'pour':{
+   if(!coffee.base||!coffee.flavor||coffee.running)return
+   coffee.start=performance.now();coffee.running=true;render()
+   $('.cupScene').classList.add('pouring')
+   $('.meter').scrollIntoView({block:'nearest'});break
+  }
+  case 'stopPour':{
+   const f=coffee
+   if(!f?.running)return
+   const [name,base,flavor,who]=town.drink(save)
+   if(f.base!==base||f.flavor!==flavor){
+    f.result={who,title:'再调一次吧',text:'我点的是'+name+'，'+(base===f.base?'风味':'基底')+'不太对。',again:true,amount:'没扣纽扣，可以重新试。'}
+   }else{
+    const fill=f.fill
+    await change('brew',{base,flavor,number:f.number,fill})
+    const a=local(),perfect=a.streak>0
+    f.result={who,title:perfect?'刚好！一滴也没多':'配方对了，下次再准一点',text:perfect?'这杯'+name+'，喝一口就舍不得走啦。':'这杯我收下啦。下次试试让刻度停在金色区里。',amount:'+'+(a.buttons-h.buttons)+' 枚纽扣'}
+    if(perfect)effect(true)
+   }
+   f.running=false;render();break
+  }
+ }
+}
+
+
+;
+const rules=makeWeek(C), M=createModel(C,rules,town), store=persistence(M)
 let save=M.empty(), editor, zone=0, photoData, backFace=false,intro=false,screen='',stack=[],busy=false
 let picBlob,picUrl,picSerial=0,hiddenAt=0,failCode,canRestore,clockDay=M.dayKey(iso())
 let audioCtx
@@ -961,10 +1728,14 @@ function showLook(next){
  $('.mirror').classList.toggle('near',editor.near)
  $('.mirror .doll').classList.toggle('closeup',editor.near)
  $('#trays').innerHTML=trays()
+ if(editor.tab==='outfit'){
+  const list=$('#trays .options'),on=$('#trays .tile.on')
+  if(on)list.scrollLeft=on.getBoundingClientRect().left-list.getBoundingClientRect().left+(on.offsetWidth-list.clientWidth)/2
+ }
  $('.outName').textContent=C.look.outfit[editor.look.outfit]
 }
 function randomLook(){
- const items=progress().inventory
+ const items=M.owned(save)
  return Object.fromEntries(M.dims.map(k=>{
   const a=Object.keys(C.look[k]).filter(v=>!C.locked.includes(v)||items.includes(v))
   return [k,a[Math.floor(Math.random()*a.length)]]
@@ -983,16 +1754,19 @@ async function protect(e){
  base('protected')
 }
 function render(offset=0){
+ stopMotion()
  picSerial++
  if(picUrl)URL.revokeObjectURL(picUrl)
  picUrl=picBlob=null
  document.documentElement.classList.toggle('reduce',save.settings.reducedMotion)
  $('#temp').hidden=!store.temp
  root.dataset.screen=screen
- const view={door,closet,sign,map:mapView,city:cityView,event:eventView,receipt,complete:finale,album,mail,photo,settings,
+ const view={door,closet,sign,map:streetView,walk:streetView,shopfront:storefrontView,guide:guideView,coffee:baristaView,city:cityView,event:eventView,receipt,complete:finale,album,mail,photo,settings,
   fridge,journal:()=>logShell('这一周的日记',logPage(progress().journal)),protected:safeMode}
  root.innerHTML=(view[screen]||(()=>confirmView(screen)))()
  paintDolls()
+ if(screen==='map'||screen==='walk')setupStreet()
+ if(screen==='coffee'&&coffee?.running)playMotion()
  if(screen==='closet')showLook()
  if(screen==='photo')develop()
  const sc=$('.scroll,.playPanel')
@@ -1011,6 +1785,7 @@ function base(v){
 }
 function home(){base(current()?.phase||'door')}
 async function back(){
+ if(screen==='coffee')coffee=null
  if(stack.length){
   const [old,y]=stack.pop();screen=old;render(y);return
  }
@@ -1100,6 +1875,11 @@ async function action(key){
    home();viewCard(save.album[0],true);break
   }
   case 'go':
+   if(avenue&&Math.abs(travel.x-stopBy(k).x)>.05&&!(avenue.target?.story&&avenue.target.shop===k)){
+    setDestination({x:stopBy(k).x,y:.72,shop:k,story:true})
+    return
+   }
+   travel.x=stopBy(k).x;travel.y=.758
    if(C.days[r.step].place===k){await change('enter');home()}
    else push(k==='home'?'house':'away')
    break
@@ -1127,6 +1907,7 @@ async function action(key){
    render(y);break
   }
   case 'newWeek':
+   resetTravel()
    await change('replay',{newRun:uid()})
    track('replay_start',{source:r.runId,delay:Date.now()-Date.parse(r.finishedAt)})
    home();break
@@ -1137,11 +1918,12 @@ async function action(key){
    if(k==='sound')effect()
    render(y);break
   }
-  case 'erase':await change('erase');editor=photoData=null;base('door');toast('本机进度已清除');break
+  case 'erase':await change('erase');resetTravel();editor=photoData=null;base('door');toast('本机进度已清除');break
   case 'backup':jsonFile(save,'绒城人生-存档');break
   case 'raw':jsonFile(await store.raw(),'绒城人生-原始记录');break
   case 'restore':save=await store.restore();base('door');toast('已恢复上一次进度');break
   case 'reload':location.reload();break
+  default:await townAction(act,k,v)
   case 'metrics':jsonFile(await store.metrics(),'绒城人生-本地试玩记录');break
   case 'clearMetrics':await store.metrics(true);toast('本机记录已清除');break
   case 'promote':save=await store.promote();base('door');toast('已连接本机存档');break
@@ -1154,7 +1936,8 @@ async function handle(key){
  if(key!=='commit'&&key!=='toggle:sound')effect()
  try{await action(key)}
  catch(e){
-  if(e.message==='NAME'){
+  if(e.message==='STREET'){toast('这次没完成，检查一下背包和纽扣。')}
+  else if(e.message==='NAME'){
    $('#invalid').textContent='请使用 1–8 个字母、汉字、数字或中点。'
    $('#invalid').classList.add('error');$('#nickname').focus()
   }else if(e.message==='STALE'){
@@ -1245,4 +2028,4 @@ async function boot(){
 boot()
 
 })();
-if("serviceWorker" in navigator && location.protocol!=="file:") navigator.serviceWorker.register("./sw.js").catch(()=>{});</script></body></html>
+if("serviceWorker" in navigator && location.protocol!=="file:") navigator.serviceWorker.register("./sw.js",{updateViaCache:"none"}).catch(()=>{});</script></body></html>
