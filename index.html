@@ -692,7 +692,7 @@ if(typeof module!=='undefined')module.exports=createModel
 ;
 const uid=()=>Array.from(crypto.getRandomValues(new Uint32Array(4)),x=>x.toString(36)).join('-')
 const iso=()=>new Date().toISOString()
-const DAY=86400000,BUILD='1.1.0'
+const DAY=86400000,BUILD='1.1.1'
 const tracking={
  session_start:['entry'],look_change:['slot','before','after'],resident_sign:['trait'],wish_set:['goal'],
  clue_read:['question'],order_submit:['question','gift','note','score'],day_commit:['day','choice','status'],
@@ -948,6 +948,13 @@ function png(canvas){
  return new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(Error('EXPORT')),'image/png'))
 }
 function download(blob,name){
+ if(inChat){
+  const dlg=document.createElement('section');dlg.className='log';dlg.style.cssText='position:absolute;inset:0;z-index:99;padding:24px;background:#fff6e8'
+  const close=document.createElement('button');close.className='pill';close.textContent='返回游戏';close.onclick=()=>dlg.remove()
+  const t=document.createElement('textarea');t.style.cssText='width:100%;height:75%;margin-top:15px;user-select:text'
+  dlg.append(close,document.createTextNode('　长按全选并复制备份'),t);root.append(dlg)
+  blob.text().then(v=>t.value=v);return
+ }
  const a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download=name;document.body.append(a)
  try{a.click()}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),45000)}
 }
@@ -955,6 +962,7 @@ function jsonFile(data,file){download(new Blob([JSON.stringify(data,null,2)],{ty
 
 ;
 const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s)),root=$('#play')
+const inChat=/MicroMessenger|wxwork/i.test(navigator.userAgent)
 const icons={
  back:'M15 5l-7 7 7 7',next:'M9 5l7 7-7 7',close:'M6 6l12 12M6 18L18 6',ok:'M4 12l5 5L20 6',
  gear:'M9 4l1-2h4l1 2 2 1 2-.3 2 3.4-1.4 1.8v4.2L21 16l-2 3.4-2-.3-2 1-1 2h-4l-1-2-2-1-2 .3L3 16l1.4-2V10L3 8l2-3.4L7 5Z M15.5 12a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0',
@@ -1029,7 +1037,7 @@ function closet(){
  return '<section class="fitting"><div class="mirror">'+pic('fitting','','cover')+header(current()?'我的衣橱':'绒城人生 · 初见')+(!current()?'<div class="opening">点点我的脸，再帮我挑身衣服吧！</div>':'')+doll(editor.look,editor.near?'closeup':'')+'<div class="sideTools">'+tool('zoom','zoom','切换近景')+tool('resetLook','undo','还原造型')+'</div><span class="outName"></span></div><div class="sheet outfit"><div id="trays">'+trays()+'</div><div class="actions">'+btn('random',icon('dice')+'随机','pill')+primary('doneLook',current()?'保存造型':'去签工牌',current()?'ok':'next')+'</div></div></section>'
 }
 function sign(){
- return '<section class="fitting"><div class="mirror">'+pic('fitting','','cover')+header('新居民工牌')+doll(editor.look)+'</div><div class="sheet form">'+titleTag('半句礼物店　 / 　见习店员')+headTitle('「我九点上班。先帮我写个名字？」')+'<label class="input"><b>昵称</b><input autocomplete="off" aria-label="昵称" id="nickname" placeholder="口袋" value="'+esc(editor.name)+'"></label><div id="invalid" role="alert">1–8 个字，可用字母、数字和中点，留空叫「口袋」。</div><div class="voice">'+voices()+'</div>'+primary('sign','签名，拍入城照','photo')+'</div></section>'
+ return '<section class="fitting"><div class="mirror">'+pic('fitting','','cover')+header('新居民工牌')+doll(editor.look)+'</div><div class="sheet form">'+titleTag('半句礼物店　 / 　见习店员')+headTitle('「我九点上班。先帮我写个名字？」')+'<label class="input"><b>昵称</b><input autocomplete="off" aria-label="昵称" id="nickname" placeholder="口袋" value="'+esc(editor.name)+'"></label><div id="invalid" role="alert">1–8 个字，可用字母、数字和中点，留空叫「口袋」。</div><div class="voice">'+voices()+'</div>'+primary('sign',inChat?'签工牌，直接进街':'签名，拍入城照','photo')+'</div></section>'
 }
 function voices(){return Object.entries(C.trait).map(([v,t],i)=>btn('voice:'+v,'<b>'+t+'</b><span>'+(i?'窗台再放一盏灯，就可以请你来坐了。':'我没想买。就看看它有没有我的码。')+'</span>',editor.trait===v?'on':'','aria-pressed="'+(editor.trait===v)+'"')).join('')}
 const districts=[['绒安里',.431,.75,'从绒安里小屋向右走到礼物店打工，向左走可逛面包店、咖啡馆和花店。'],['梧桐街',.155,.646,'转角公寓与精品服装店 · 未来可在此试衣、街拍。'],['星光湾',.719,.26,'隔江相望的写字楼 · 未来的职业与住处。'],['花漾里',.79,.765,'毛线球下面的手作市集 · 未来能摆摊做娃衣。'],['月亮岸',.216,.436,'钟楼下的约会地点 · 节日与合影计划。'],['云朵岛',.17,.202,'风车、花园和白云 · 留给未来的假日。']]
@@ -1122,7 +1130,7 @@ function mail(){
 }
 function photo(){
  const a=photoData,s=a.textSnapshot,i=save.album.findIndex(c=>c.cardId===a.cardId)
- return '<section class="log photo">'+header(a.kind==='entry'?'入城纪念照':a.kind==='question'?'请朋友帮忙选':'第 '+i+' 周 · 纪念卡','back',false)+'<div class="scroll section"><div class="print"><p>正在冲印…</p></div><div id="printHint" role="status">可长按图片保存，或下载 PNG。</div><div class="minirow">'+(a.kind!=='question'?btn('flip',backFace?'看正面':'翻到背面','pill'):'')+btn('download',icon('save')+'保存图片','pill','disabled')+(typeof navigator.share==='function'?btn('share','分享','pill','disabled'):'')+'</div>'+(s.journal?'<details><summary>回看这周的账本和信件</summary>'+s.letters.map(m=>'<p>'+m+'</p>').join('')+logPage(s.journal)+'</details>':'')+'</div><div class="foot">'+primary('back',intro?'拿好工牌，去绒安里':a.kind==='question'?'回到店里':'收好照片')+'</div></section>'
+ return '<section class="log photo">'+header(a.kind==='entry'?'入城纪念照':a.kind==='question'?'请朋友帮忙选':'第 '+i+' 周 · 纪念卡','back',false)+'<div class="scroll section"><div class="print"><p>正在冲印…</p></div><div id="printHint" role="status">'+(inChat?'长按上方照片保存到手机。':'可长按图片保存，或下载 PNG。')+'</div><div class="minirow">'+(a.kind!=='question'?btn('flip',backFace?'看正面':'翻到背面','pill'):'')+(inChat?'':btn('download',icon('save')+'保存图片','pill','disabled')+(typeof navigator.share==='function'?btn('share','分享','pill','disabled'):''))+'</div>'+(s.journal?'<details><summary>回看这周的账本和信件</summary>'+s.letters.map(m=>'<p>'+m+'</p>').join('')+logPage(s.journal)+'</details>':'')+'</div><div class="foot">'+primary('back',intro?'拿好工牌，去绒安里':a.kind==='question'?'回到店里':'收好照片')+'</div></section>'
 }
 function settings(){
  const toggle=(k,title,desc)=>btn('toggle:'+k,'<span><b>'+title+'</b><small>'+desc+'</small></span><i class="switch"></i>','setting','role="switch" aria-checked="'+!!save.settings[k]+'"')
@@ -1803,8 +1811,8 @@ async function develop(){
   frame.replaceChildren(cv)
   const blob=await png(cv)
   if(id!==picSerial)return
-  const img=new Image();img.alt='绒城人生纪念图';img.src=picUrl=URL.createObjectURL(blob)
-  await img.decode()
+  const img=new Image();img.alt='绒城人生纪念图';img.src=inChat?cv.toDataURL('image/png'):(picUrl=URL.createObjectURL(blob))
+  if(img.decode)await img.decode()
   if(id!==picSerial)return
   picBlob=blob;frame.replaceChildren(img)
   all('[data-act=download],[data-act=share]').forEach(b=>b.disabled=false)
@@ -1872,7 +1880,7 @@ async function action(key){
    const name=M.name(editor.name)
    await change('sign',{name,trait:editor.trait,profileId:uid(),residentId:uid(),newRun:uid(),look:editor.look})
    track('resident_sign',{trait:editor.trait});track('card_create',{kind:'entry'})
-   home();viewCard(save.album[0],true);break
+   home();if(!inChat)viewCard(save.album[0],true);else toast('工牌已收进相册，点店名就能进店。',1800);break
   }
   case 'go':
    if(avenue&&Math.abs(travel.x-stopBy(k).x)>.05&&!(avenue.target?.story&&avenue.target.shop===k)){
@@ -1923,10 +1931,10 @@ async function action(key){
   case 'raw':jsonFile(await store.raw(),'绒城人生-原始记录');break
   case 'restore':save=await store.restore();base('door');toast('已恢复上一次进度');break
   case 'reload':location.reload();break
-  default:await townAction(act,k,v)
   case 'metrics':jsonFile(await store.metrics(),'绒城人生-本地试玩记录');break
   case 'clearMetrics':await store.metrics(true);toast('本机记录已清除');break
   case 'promote':save=await store.promote();base('door');toast('已连接本机存档');break
+  default:return townAction(act,k,v)
  }
 }
 async function handle(key){
